@@ -50,14 +50,6 @@
   .stat-number { font-family: var(--serif); font-size: 2.8rem; font-weight: 700; color: var(--white); line-height: 1; margin-bottom: 0.4rem; }
   .stat-number span { color: var(--accent); }
   .stat-label { font-size: 0.78rem; color: rgba(255,255,255,0.45); letter-spacing: 0.06em; text-transform: uppercase; }
-  .hero-roles { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-  .role-tag { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.4rem 0.85rem; border: 1px solid rgba(255,255,255,0.2); color: rgba(255,255,255,0.7); }
-  .role-tag.active { background: var(--accent); border-color: var(--accent); color: var(--white); }
-  .skills-strip { background: var(--accent); padding: 1.5rem 3rem; overflow: hidden; }
-  .skills-ticker { display: flex; gap: 3rem; animation: ticker 22s linear infinite; white-space: nowrap; }
-  @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-  .skill-pill { font-size: 0.8rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--white); display: flex; align-items: center; gap: 1rem; flex-shrink: 0; }
-  .skill-pill::after { content: '·'; color: rgba(255,255,255,0.5); }
   #work { padding: 6rem 3rem; }
   .section-header { display: flex; align-items: baseline; gap: 1.5rem; margin-bottom: 3.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
   .section-num { font-family: var(--serif); font-size: 0.85rem; color: var(--accent); font-style: italic; }
@@ -178,8 +170,8 @@
         <div class="stat-label">Years experience</div>
       </div>
       <div class="stat-block">
-        <div class="stat-number">80<span>%</span></div>
-        <div class="stat-label">Efficiency gains driven</div>
+        <div class="stat-number">115<span>%</span></div>
+        <div class="stat-label">YoY delivery gain at Adobe</div>
       </div>
       <div class="stat-block">
         <div class="stat-number">65<span>%</span></div>
@@ -190,38 +182,8 @@
         <div class="stat-label">Industries led</div>
       </div>
     </div>
-    <div class="hero-roles">
-      <span class="role-tag active">Design Systems</span>
-      <span class="role-tag">AI/LLM UX</span>
-      <span class="role-tag">Automotive HMI</span>
-      <span class="role-tag">UX Strategy</span>
-      <span class="role-tag">Research</span>
-    </div>
   </div>
 </section>
-
-<div class="skills-strip">
-  <div class="skills-ticker">
-    <span class="skill-pill">UX Strategy</span>
-    <span class="skill-pill">Design Systems</span>
-    <span class="skill-pill">AI/LLM Products</span>
-    <span class="skill-pill">Automotive HMI</span>
-    <span class="skill-pill">User Research</span>
-    <span class="skill-pill">Rapid Prototyping</span>
-    <span class="skill-pill">Data Visualisation</span>
-    <span class="skill-pill">Cross-Product Alignment</span>
-    <span class="skill-pill">Workshop Facilitation</span>
-    <span class="skill-pill">UX Strategy</span>
-    <span class="skill-pill">Design Systems</span>
-    <span class="skill-pill">AI/LLM Products</span>
-    <span class="skill-pill">Automotive HMI</span>
-    <span class="skill-pill">User Research</span>
-    <span class="skill-pill">Rapid Prototyping</span>
-    <span class="skill-pill">Data Visualisation</span>
-    <span class="skill-pill">Cross-Product Alignment</span>
-    <span class="skill-pill">Workshop Facilitation</span>
-  </div>
-</div>
 
 <section id="work">
   <div class="section-header reveal">
@@ -230,7 +192,7 @@
   </div>
   <div class="projects-grid">
 
-    <a href="https://sucharitaghosh26.wixsite.com/home/jaguar-landrover" class="project-card bg-jlr featured reveal">
+    <a href="projects/jaguar-landrover.html" class="project-card bg-jlr featured reveal">
       <img src="https://static.wixstatic.com/media/1bec6e_eb12ad425a2748d9aedecfef974de17c~mv2.png/v1/crop/x_11,y_70,w_1098,h_590/fill/w_627,h_336,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Rectangle%205.png" alt="Jaguar Land Rover" class="project-img" onerror="this.style.display='none'">
       <div class="project-overlay">
         <div class="project-tags">
@@ -244,7 +206,7 @@
       </div>
     </a>
 
-    <a href="https://sucharitaghosh26.wixsite.com/home/coles-supermarket" class="project-card bg-coles reveal">
+    <a href="projects/coles-supermarket.html" class="project-card bg-coles reveal">
       <img src="https://static.wixstatic.com/media/1bec6e_0006ae1c0968421e8aa593e1f13763b0~mv2.png/v1/crop/x_0,y_27,w_2180,h_1170/fill/w_627,h_336,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screenshot%202020-10-24%20at%207_02_11%20pm.png" alt="Coles Supermarket" class="project-img" onerror="this.style.display='none'">
       <div class="project-overlay">
         <div class="project-tags">
@@ -253,12 +215,12 @@
           <span class="project-tag">AR</span>
         </div>
         <h3 class="project-title">Revolutionising Digital Retail</h3>
-        <p class="project-desc">A 3-week end-to-end redesign for Coles Supermarkets Australia — incorporating AR, persona-driven features, and a next-gen retail experience to boost in-store and online sales.</p>
+        <p class="project-desc">A strategy-led redesign for Coles Supermarkets Australia — incorporating AR, persona-driven features, and a next-gen retail experience to boost in-store and online sales.</p>
         <span class="project-link">View case study</span>
       </div>
     </a>
 
-    <a href="https://sucharitaghosh26.wixsite.com/home/mobiquity" class="project-card bg-mob reveal">
+    <a href="projects/mobiquity.html" class="project-card bg-mob reveal">
       <img src="https://static.wixstatic.com/media/1bec6e_62e47a3ab9954ce3bfb8ab64d4bfcb47~mv2_d_3840_1528_s_2.png/v1/crop/x_109,y_0,w_2848,h_1528/fill/w_627,h_336,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Mask%20Group%203%402x.png" alt="Mobiquity" class="project-img" onerror="this.style.display='none'">
       <div class="project-overlay">
         <div class="project-tags">
@@ -272,7 +234,7 @@
       </div>
     </a>
 
-    <a href="https://sucharitaghosh26.wixsite.com/home/spirent" class="project-card bg-spirent wide reveal">
+    <a href="projects/spirent.html" class="project-card bg-spirent wide reveal">
       <img src="https://static.wixstatic.com/media/1bec6e_6e5fa013fda84ee49d2dfbcdabde8cea~mv2.png/v1/fill/w_627,h_336,al_c,lg_1,q_85,enc_avif,quality_auto/Project%20-2.png" alt="Spirent" class="project-img" onerror="this.style.display='none'">
       <div class="project-overlay">
         <div class="project-tags">
@@ -295,7 +257,7 @@
       <h2 class="section-title">About Me</h2>
     </div>
     <p class="about-lead reveal">In my 15-year multidisciplinary career, I have worked across systems design, interaction design, automotive UX, and design strategy.</p>
-    <p class="about-body reveal">I have led UX for Finance at JPMorganChase, building an agentic AI platform adopted across multiple lines of business. Before that, I led strategic JAPAC engagements at Adobe's Digital Strategy and Solutions team — contributing to a 65% sales win rate and mentoring a team of designers.</p>
+    <p class="about-body reveal">I have led UX for Finance at JPMorganChase. Before that, I led strategic JAPAC engagements at Adobe's Digital Strategy and Solutions team — contributing to a 65% sales win rate and mentoring a team of designers.</p>
     <p class="about-body reveal">I thrive at the intersection of strategy and craft — able to hold the big picture while sweating the details. I am most energised when designing for complex systems where clarity is hard-won.</p>
     <div class="awards-row reveal">
       <div class="award-card">
@@ -322,7 +284,7 @@
           <div class="exp-period">Jul 2022 - Present</div>
         </div>
         <div class="exp-role">VP UX Strategist, India</div>
-        <p class="exp-desc">Led enterprise-scale AI-driven design initiatives across Finance. Conceived and scaled an LLM-powered intelligent information platform driving up to 80% efficiency gains, while modernising legacy tools and mentoring cross-functional teams.</p>
+        <p class="exp-desc">Led enterprise-scale design initiatives across Finance, modernising legacy tools and mentoring cross-functional teams.</p>
       </li>
       <li class="exp-item reveal">
         <div class="exp-header">
