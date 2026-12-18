@@ -3,393 +3,131 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Sucharita Ghosh — UX Design Strategist</title>
+<title>Sucharita Ghosh | UX Design Strategist</title>
+<meta name="description" content="Sucharita Ghosh is a UX design strategist with 15 years across design systems, automotive HMI and finance, turning complexity into clarity.">
+<meta property="og:title" content="Sucharita Ghosh | UX Design Strategist">
+<meta property="og:description" content="Transforming complexity into clarity through design systems and cross-product alignment.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f5f3ee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121212'/%3E%3Cpath d='M10 34c6-22 12 18 18-2s8-14 12 2' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M40 34h14' stroke='%232437ff' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  :root {
-    --black: #0d0d0d;
-    --white: #f9f6f1;
-    --accent: #c8502a;
-    --accent-light: #f0ebe4;
-    --mid: #6b6b6b;
-    --border: rgba(13,13,13,0.12);
-    --serif: 'Playfair Display', Georgia, serif;
-    --sans: 'DM Sans', sans-serif;
-  }
-  html { scroll-behavior: smooth; }
-  body { font-family: var(--sans); background: var(--white); color: var(--black); font-size: 16px; line-height: 1.6; cursor: none; }
-  .cursor { position: fixed; width: 10px; height: 10px; background: var(--accent); border-radius: 50%; pointer-events: none; z-index: 9999; transform: translate(-50%,-50%); transition: width 0.2s, height 0.2s; }
-  .cursor-ring { position: fixed; width: 36px; height: 36px; border: 1.5px solid var(--accent); border-radius: 50%; pointer-events: none; z-index: 9998; transform: translate(-50%,-50%); transition: width 0.25s, height 0.25s; opacity: 0.5; }
-  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1.4rem 3rem; background: var(--white); border-bottom: 1px solid var(--border); transition: box-shadow 0.3s; }
-  nav.scrolled { box-shadow: 0 2px 20px rgba(0,0,0,0.06); }
-  .nav-logo { font-family: var(--serif); font-size: 1.1rem; font-weight: 700; color: var(--black); text-decoration: none; }
-  .nav-logo span { color: var(--accent); }
-  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
-  .nav-links a { font-size: 0.82rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mid); text-decoration: none; position: relative; transition: color 0.2s; }
-  .nav-links a::after { content: ''; position: absolute; bottom: -3px; left: 0; width: 0; height: 1.5px; background: var(--accent); transition: width 0.25s; }
-  .nav-links a:hover { color: var(--black); }
-  .nav-links a:hover::after { width: 100%; }
-  #home { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; padding-top: 80px; }
-  .hero-left { display: flex; flex-direction: column; justify-content: center; padding: 5rem 3rem; border-right: 1px solid var(--border); }
-  .hero-eyebrow { font-size: 0.75rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.75rem; }
-  .hero-eyebrow::before { content: ''; display: inline-block; width: 28px; height: 1.5px; background: var(--accent); }
-  .hero-name { font-family: var(--serif); font-size: clamp(3rem, 5.5vw, 5.5rem); line-height: 1.05; font-weight: 700; letter-spacing: -0.03em; }
-  .hero-name em { font-style: italic; color: var(--accent); }
-  .hero-tagline { font-family: var(--serif); font-size: clamp(1rem, 1.6vw, 1.25rem); color: var(--mid); line-height: 1.5; max-width: 480px; margin: 1.8rem 0 3rem; font-style: italic; }
-  .hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; }
-  .btn-primary { display: inline-block; padding: 0.85rem 2rem; background: var(--black); color: var(--white); font-size: 0.82rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; transition: background 0.2s, transform 0.15s; }
-  .btn-primary:hover { background: var(--accent); transform: translateY(-2px); }
-  .btn-outline { display: inline-block; padding: 0.85rem 2rem; border: 1.5px solid var(--black); color: var(--black); font-size: 0.82rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; transition: border-color 0.2s, color 0.2s, transform 0.15s; }
-  .btn-outline:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
-  .hero-right { display: flex; flex-direction: column; justify-content: flex-end; padding: 5rem 3rem; background: var(--black); position: relative; overflow: hidden; }
-  .hero-right::before { content: 'UX'; position: absolute; top: -0.1em; right: -0.05em; font-family: var(--serif); font-size: 22vw; font-weight: 700; color: rgba(255,255,255,0.04); line-height: 1; pointer-events: none; }
-  .hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-bottom: 2.5rem; }
-  .stat-block { padding: 2rem; border: 1px solid rgba(255,255,255,0.08); }
-  .stat-number { font-family: var(--serif); font-size: 2.8rem; font-weight: 700; color: var(--white); line-height: 1; margin-bottom: 0.4rem; }
-  .stat-number span { color: var(--accent); }
-  .stat-label { font-size: 0.78rem; color: rgba(255,255,255,0.45); letter-spacing: 0.06em; text-transform: uppercase; }
-  #work { padding: 6rem 3rem; }
-  .section-header { display: flex; align-items: baseline; gap: 1.5rem; margin-bottom: 3.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
-  .section-num { font-family: var(--serif); font-size: 0.85rem; color: var(--accent); font-style: italic; }
-  .section-title { font-family: var(--serif); font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
-  .projects-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
-  .project-card { position: relative; overflow: hidden; background: var(--black); aspect-ratio: 16/9; text-decoration: none; display: block; }
-  .project-card.featured { grid-column: span 2; aspect-ratio: 21/8; }
-  .project-card.wide { grid-column: span 2; aspect-ratio: 21/8; }
-  .project-img { width: 100%; height: 100%; object-fit: cover; opacity: 0.55; transition: opacity 0.5s, transform 0.6s; display: block; }
-  .project-card:hover .project-img { opacity: 0.3; transform: scale(1.04); }
-  .project-overlay { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; padding: 2rem 2.5rem; }
-  .project-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.75rem; }
-  .project-tag { font-size: 0.68rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); background: rgba(200,80,42,0.15); padding: 0.25rem 0.6rem; border: 1px solid rgba(200,80,42,0.3); }
-  .project-title { font-family: var(--serif); font-size: clamp(1.2rem, 2.2vw, 1.9rem); font-weight: 700; color: var(--white); line-height: 1.2; margin-bottom: 0.5rem; }
-  .project-desc { font-size: 0.85rem; color: rgba(255,255,255,0.6); line-height: 1.5; max-width: 520px; margin-bottom: 1.2rem; opacity: 0; transition: opacity 0.3s; }
-  .project-card:hover .project-desc { opacity: 1; }
-  .project-link { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.78rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--white); opacity: 0; transform: translateY(6px); transition: opacity 0.3s, transform 0.3s; }
-  .project-link::after { content: '->'; }
-  .project-card:hover .project-link { opacity: 1; transform: translateY(0); }
-  .project-placeholder { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-family: var(--serif); font-size: 4rem; color: rgba(255,255,255,0.06); font-style: italic; }
-  .bg-jlr { background: #1a1a2e; }
-  .bg-jpm { background: #0d1b2a; }
-  .bg-coles { background: #1a0a00; }
-  .bg-mob { background: #0a1a0d; }
-  .bg-spirent { background: #1a1a1a; }
-  #about { background: var(--black); color: var(--white); display: grid; grid-template-columns: 1fr 1fr; }
-  .about-left { padding: 6rem 4rem 6rem 3rem; border-right: 1px solid rgba(255,255,255,0.08); }
-  .about-left .section-header { border-color: rgba(255,255,255,0.1); }
-  .about-left .section-title { color: var(--white); }
-  .about-lead { font-family: var(--serif); font-size: clamp(1.05rem, 1.6vw, 1.25rem); line-height: 1.7; color: rgba(255,255,255,0.85); margin-bottom: 1.5rem; font-style: italic; }
-  .about-body { font-size: 0.95rem; line-height: 1.8; color: rgba(255,255,255,0.6); margin-bottom: 1.5rem; }
-  .about-links { display: flex; gap: 1rem; margin-top: 2.5rem; flex-wrap: wrap; }
-  .about-links a { font-size: 0.78rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; padding: 0.7rem 1.5rem; border: 1px solid rgba(255,255,255,0.25); color: rgba(255,255,255,0.75); transition: all 0.2s; }
-  .about-links a:hover { background: var(--accent); border-color: var(--accent); color: var(--white); }
-  .about-right { padding: 6rem 3rem 6rem 4rem; }
-  .experience-list { list-style: none; }
-  .exp-item { padding: 2rem 0; border-bottom: 1px solid rgba(255,255,255,0.07); }
-  .exp-item:first-child { padding-top: 0; }
-  .exp-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem; }
-  .exp-company { font-family: var(--serif); font-size: 1.1rem; font-weight: 700; color: var(--white); }
-  .exp-period { font-size: 0.75rem; color: var(--accent); letter-spacing: 0.06em; white-space: nowrap; margin-left: 1rem; margin-top: 0.2rem; }
-  .exp-role { font-size: 0.82rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.45); margin-bottom: 0.75rem; }
-  .exp-desc { font-size: 0.88rem; line-height: 1.7; color: rgba(255,255,255,0.55); }
-  .awards-row { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 3rem; }
-  .award-card { background: var(--accent-light); padding: 2rem 2.5rem; border-left: 3px solid var(--accent); }
-  .award-year { font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.5rem; }
-  .award-title { font-family: var(--serif); font-size: 1rem; font-weight: 700; margin-bottom: 0.4rem; }
-  .award-org { font-size: 0.82rem; color: var(--mid); }
-  .contact-strip { background: var(--black); border-top: 1px solid rgba(255,255,255,0.06); display: grid; grid-template-columns: 1fr 1fr; }
-  .contact-left { padding: 5rem 4rem 5rem 3rem; border-right: 1px solid rgba(255,255,255,0.08); display: flex; flex-direction: column; justify-content: center; }
-  .contact-eyebrow { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; display: flex; align-items: center; gap: 0.75rem; }
-  .contact-eyebrow::before { content: ''; display: inline-block; width: 28px; height: 1.5px; background: var(--accent); }
-  .contact-headline { font-family: var(--serif); font-size: clamp(2rem, 3.5vw, 3.2rem); font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; color: var(--white); margin-bottom: 1.5rem; }
-  .contact-headline em { color: var(--accent); font-style: italic; }
-  .contact-sub { font-size: 0.95rem; color: rgba(255,255,255,0.5); line-height: 1.7; max-width: 400px; margin-bottom: 2.5rem; }
-  .contact-email { font-family: var(--serif); font-size: 1.1rem; font-style: italic; color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); padding-bottom: 2px; display: inline-block; transition: opacity 0.2s; }
-  .contact-email:hover { opacity: 0.7; }
-  .contact-right { padding: 5rem 3rem 5rem 4rem; display: flex; flex-direction: column; justify-content: center; }
-  .contact-detail { padding: 1.5rem 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
-  .contact-detail-label { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.4rem; }
-  .contact-detail-value { font-family: var(--serif); font-size: 1rem; color: var(--white); }
-  .contact-detail-value a { color: var(--white); text-decoration: none; transition: color 0.2s; }
-  .contact-detail-value a:hover { color: var(--accent); }
-  footer { background: var(--black); padding: 2rem 3rem; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid rgba(255,255,255,0.08); }
-  .footer-copy { font-size: 0.78rem; color: rgba(255,255,255,0.3); letter-spacing: 0.06em; }
-  .footer-name { font-family: var(--serif); font-size: 0.95rem; color: rgba(255,255,255,0.6); font-style: italic; }
-  .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
-  .reveal.visible { opacity: 1; transform: none; }
-  @media (max-width: 900px) {
-    nav { padding: 1.2rem 1.5rem; }
-    body { cursor: auto; }
-    .cursor, .cursor-ring { display: none; }
-    #home { grid-template-columns: 1fr; min-height: auto; }
-    .hero-left { padding: 4rem 1.5rem 3rem; border-right: none; border-bottom: 1px solid var(--border); }
-    .hero-right { padding: 3rem 1.5rem; min-height: 50vh; }
-    #work { padding: 4rem 1.5rem; }
-    .projects-grid { grid-template-columns: 1fr; }
-    .project-card.featured, .project-card.wide { grid-column: span 1; aspect-ratio: 16/9; }
-    #about { grid-template-columns: 1fr; }
-    .about-left { padding: 4rem 1.5rem 3rem; border-right: none; }
-    .about-right { padding: 3rem 1.5rem 4rem; }
-    .awards-row { grid-template-columns: 1fr; }
-    .contact-strip { grid-template-columns: 1fr; }
-    .contact-left { padding: 4rem 1.5rem 3rem; border-right: none; }
-    .contact-right { padding: 3rem 1.5rem 4rem; }
-    footer { flex-direction: column; gap: 0.5rem; text-align: center; }
-  }
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="cursor" id="cursor"></div>
-<div class="cursor-ring" id="cursor-ring"></div>
-
-<nav id="nav">
-  <a href="#home" class="nav-logo">S<span>.</span>G</a>
+<nav>
+  <a class="brand" href="#top"><svg viewBox="0 0 38 22" aria-hidden="true"><path d="M1 11C5 1 9 21 13 11S19 1 22 12 26 11 26 11" fill="none" stroke="#121212" stroke-width="1.4" stroke-linecap="round"/><path d="M26 11H37" fill="none" stroke="#2437ff" stroke-width="3" stroke-linecap="round"/></svg>Sucharita Ghosh</a>
   <ul class="nav-links">
     <li><a href="#work">Work</a></li>
     <li><a href="#about">About</a></li>
-    <li><a href="Sucharita-Ghosh-Resume.pdf" target="_blank">Resume</a></li>
+    <li class="hide-sm"><a href="Sucharita-Ghosh-Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+    <li><a class="pill solid" href="mailto:sucharitaghosh26@gmail.com">Email me</a></li>
   </ul>
 </nav>
 
-<section id="home">
-  <div class="hero-left">
-    <p class="hero-eyebrow">UX Design Strategist</p>
-    <h1 class="hero-name">Sucharita<br><em>Ghosh</em></h1>
-    <p class="hero-tagline">Transforming complexity into clarity through design systems and cross-product alignment.</p>
-    <div class="hero-ctas">
-      <a href="#work" class="btn-primary">View Work</a>
-      <a href="#contact" class="btn-outline">Get In Touch</a>
-    </div>
-  </div>
-  <div class="hero-right">
-    <div class="hero-stats">
-      <div class="stat-block">
-        <div class="stat-number">15<span>+</span></div>
-        <div class="stat-label">Years experience</div>
-      </div>
-      <div class="stat-block">
-        <div class="stat-number">115<span>%</span></div>
-        <div class="stat-label">YoY delivery gain at Adobe</div>
-      </div>
-      <div class="stat-block">
-        <div class="stat-number">65<span>%</span></div>
-        <div class="stat-label">Sales win rate at Adobe</div>
-      </div>
-      <div class="stat-block">
-        <div class="stat-number">3<span>x</span></div>
-        <div class="stat-label">Industries led</div>
+<header class="hero" id="top">
+  <p class="label">ux design strategist / india</p>
+  <h1>Complexity in. <span class="clear">Clarity out.</span></h1>
+  <svg class="strand" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+    <path class="tangle" pathLength="1" d="M0 110C60 10 140 210 200 110S300 0 340 120 420 230 470 100 560 10 600 130C640 230 700 40 740 110"/>
+    <path class="line" pathLength="1" d="M740 110H1180"/>
+    <circle cx="1186" cy="110" r="9"/>
+  </svg>
+  <div class="hero-grid">
+    <div>
+      <p class="hero-lead">Transforming complexity into clarity through design systems and cross-product alignment.</p>
+      <div class="hero-actions">
+        <a class="pill solid" href="#work">See the work</a>
+        <a class="pill" href="Sucharita-Ghosh-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
       </div>
     </div>
-  </div>
-</section>
-
-<section id="work">
-  <div class="section-header reveal">
-    <span class="section-num">01</span>
-    <h2 class="section-title">Selected Work</h2>
-  </div>
-  <div class="projects-grid">
-
-    <a href="projects/jaguar-landrover.html" class="project-card bg-jlr featured reveal">
-      <img src="https://static.wixstatic.com/media/1bec6e_eb12ad425a2748d9aedecfef974de17c~mv2.png/v1/crop/x_11,y_70,w_1098,h_590/fill/w_627,h_336,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Rectangle%205.png" alt="Jaguar Land Rover" class="project-img" onerror="this.style.display='none'">
-      <div class="project-overlay">
-        <div class="project-tags">
-          <span class="project-tag">Automotive HMI</span>
-          <span class="project-tag">Research</span>
-          <span class="project-tag">Prototyping</span>
-        </div>
-        <h3 class="project-title">Personalising a Self-Learning Car</h3>
-        <p class="project-desc">Designed the infotainment system of the future — transforming how drivers interact with automotive HMI for Jaguar Land Rover.</p>
-        <span class="project-link">View case study</span>
-      </div>
-    </a>
-
-    <a href="projects/coles-supermarket.html" class="project-card bg-coles reveal">
-      <img src="https://static.wixstatic.com/media/1bec6e_0006ae1c0968421e8aa593e1f13763b0~mv2.png/v1/crop/x_0,y_27,w_2180,h_1170/fill/w_627,h_336,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screenshot%202020-10-24%20at%207_02_11%20pm.png" alt="Coles Supermarket" class="project-img" onerror="this.style.display='none'">
-      <div class="project-overlay">
-        <div class="project-tags">
-          <span class="project-tag">Research</span>
-          <span class="project-tag">Art of Possible</span>
-          <span class="project-tag">AR</span>
-        </div>
-        <h3 class="project-title">Revolutionising Digital Retail</h3>
-        <p class="project-desc">A strategy-led redesign for Coles Supermarkets Australia — incorporating AR, persona-driven features, and a next-gen retail experience to boost in-store and online sales.</p>
-        <span class="project-link">View case study</span>
-      </div>
-    </a>
-
-    <a href="projects/mobiquity.html" class="project-card bg-mob reveal">
-      <img src="https://static.wixstatic.com/media/1bec6e_62e47a3ab9954ce3bfb8ab64d4bfcb47~mv2_d_3840_1528_s_2.png/v1/crop/x_109,y_0,w_2848,h_1528/fill/w_627,h_336,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Mask%20Group%203%402x.png" alt="Mobiquity" class="project-img" onerror="this.style.display='none'">
-      <div class="project-overlay">
-        <div class="project-tags">
-          <span class="project-tag">Fintech</span>
-          <span class="project-tag">HMI</span>
-          <span class="project-tag">Prototyping</span>
-        </div>
-        <h3 class="project-title">Solving Problems with a Digital Wallet</h3>
-        <p class="project-desc">Designed a white-label digital wallet for Mahindra Comviva — a path-breaking product at the intersection of mobile payments and financial inclusion.</p>
-        <span class="project-link">View case study</span>
-      </div>
-    </a>
-
-    <a href="projects/spirent.html" class="project-card bg-spirent wide reveal">
-      <img src="https://static.wixstatic.com/media/1bec6e_6e5fa013fda84ee49d2dfbcdabde8cea~mv2.png/v1/fill/w_627,h_336,al_c,lg_1,q_85,enc_avif,quality_auto/Project%20-2.png" alt="Spirent" class="project-img" onerror="this.style.display='none'">
-      <div class="project-overlay">
-        <div class="project-tags">
-          <span class="project-tag">UX</span>
-          <span class="project-tag">Enterprise</span>
-        </div>
-        <h3 class="project-title">Minimising User Strain with UX</h3>
-        <p class="project-desc">Helped a network testing company reduce human discomfort and increase productivity — making it easier to surface and resolve issues across deployed devices and services.</p>
-        <span class="project-link">View case study</span>
-      </div>
-    </a>
-
-  </div>
-</section>
-
-<section id="about">
-  <div class="about-left">
-    <div class="section-header reveal">
-      <span class="section-num">02</span>
-      <h2 class="section-title">About Me</h2>
-    </div>
-    <p class="about-lead reveal">In my 15-year multidisciplinary career, I have worked across systems design, interaction design, automotive UX, and design strategy.</p>
-    <p class="about-body reveal">I have led UX for Finance at JPMorganChase. Before that, I led strategic JAPAC engagements at Adobe's Digital Strategy and Solutions team — contributing to a 65% sales win rate and mentoring a team of designers.</p>
-    <p class="about-body reveal">I thrive at the intersection of strategy and craft — able to hold the big picture while sweating the details. I am most energised when designing for complex systems where clarity is hard-won.</p>
-    <div class="awards-row reveal">
-      <div class="award-card">
-        <p class="award-year">2020</p>
-        <p class="award-title">Employee of the Year</p>
-        <p class="award-org">Adobe Systems</p>
-      </div>
-      <div class="award-card">
-        <p class="award-year">2019</p>
-        <p class="award-title">Sales Achievement Award</p>
-        <p class="award-org">Adobe Systems</p>
-      </div>
-    </div>
-    <div class="about-links reveal">
-      <a href="https://www.linkedin.com/in/sucharitaghosh/" target="_blank">LinkedIn</a>
-      <a href="Sucharita-Ghosh-Resume.pdf" target="_blank">Download Resume</a>
-    </div>
-  </div>
-  <div class="about-right">
-    <ul class="experience-list">
-      <li class="exp-item reveal">
-        <div class="exp-header">
-          <div class="exp-company">JPMorganChase</div>
-          <div class="exp-period">Jul 2022 - Present</div>
-        </div>
-        <div class="exp-role">VP UX Strategist, India</div>
-        <p class="exp-desc">Led enterprise-scale design initiatives across Finance, modernising legacy tools and mentoring cross-functional teams.</p>
-      </li>
-      <li class="exp-item reveal">
-        <div class="exp-header">
-          <div class="exp-company">Adobe Systems</div>
-          <div class="exp-period">Jan 2019 - Jun 2022</div>
-        </div>
-        <div class="exp-role">Lead UX Designer, India</div>
-        <p class="exp-desc">Led strategic JAPAC engagements for major Financial Services and Technology clients. Managed a 4-person team, achieved 115% YoY delivery improvement, and directed rapid end-to-end redesigns including Coles Supermarkets with AR capabilities.</p>
-      </li>
-      <li class="exp-item reveal">
-        <div class="exp-header">
-          <div class="exp-company">Reliance Jio Infocomm</div>
-          <div class="exp-period">Sep 2018 - Dec 2018</div>
-        </div>
-        <div class="exp-role">Design Manager, India</div>
-        <p class="exp-desc">Established the future design vision for the Jio gig experience platform across TV, web, and mobile. Led a London-based design team and facilitated cross-functional workshops.</p>
-      </li>
-      <li class="exp-item reveal">
-        <div class="exp-header">
-          <div class="exp-company">Tata Elxsi</div>
-          <div class="exp-period">Apr 2012 - Sep 2018</div>
-        </div>
-        <div class="exp-role">Senior UX Designer, India</div>
-        <p class="exp-desc">Drove design for Royal Dutch Shell's UK loyalty programme and led HMI entertainment features for Jaguar Land Rover, integrating new designs into production software stacks.</p>
-      </li>
+    <ul class="spec">
+      <li><span class="label">now</span><span>VP UX Strategist, Finance, JPMorganChase</span></li>
+      <li><span class="label">before</span><span>Adobe, Reliance Jio, Tata Elxsi</span></li>
+      <li><span class="label">experience</span><span>15 years across finance, retail, automotive and telecom</span></li>
+      <li><span class="label">focus</span><span>Design systems, strategy, cross-product alignment</span></li>
     </ul>
   </div>
+</header>
+
+<section class="section" id="work">
+  <div class="section-head"><h2>Selected work</h2><span class="label">4 projects</span></div>
+  <div class="rows">
+    <a class="row" href="projects/jaguar-landrover.html">
+      <div class="row-thumb"><img src="https://static.wixstatic.com/media/1bec6e_eb12ad425a2748d9aedecfef974de17c~mv2.png/v1/crop/x_11,y_70,w_1098,h_590/fill/w_627,h_336,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Rectangle%205.png" alt="Jaguar Land Rover infotainment" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="row-body">
+        <span class="label">automotive HMI / research / prototyping</span>
+        <h3 class="row-title">Personalising a self-learning car</h3>
+        <p class="row-desc">Designed the infotainment system of the future for Jaguar Land Rover, changing how drivers interact with automotive HMI.</p>
+      </div>
+      <span class="arrow" aria-hidden="true">&rarr;</span>
+    </a>
+    <a class="row" href="projects/coles-supermarket.html">
+      <div class="row-thumb"><img src="https://static.wixstatic.com/media/1bec6e_0006ae1c0968421e8aa593e1f13763b0~mv2.png/v1/crop/x_0,y_27,w_2180,h_1170/fill/w_627,h_336,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screenshot%202020-10-24%20at%207_02_11%20pm.png" alt="Coles Supermarkets prototype" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="row-body">
+        <span class="label">retail / strategy / AR</span>
+        <h3 class="row-title">Revolutionising digital retail</h3>
+        <p class="row-desc">A strategy-led redesign for Coles Supermarkets Australia, from first prototype to executive buy-in.</p>
+      </div>
+      <span class="arrow" aria-hidden="true">&rarr;</span>
+    </a>
+    <a class="row" href="projects/mobiquity.html">
+      <div class="row-thumb"><img src="https://static.wixstatic.com/media/1bec6e_62e47a3ab9954ce3bfb8ab64d4bfcb47~mv2_d_3840_1528_s_2.png/v1/crop/x_109,y_0,w_2848,h_1528/fill/w_627,h_336,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Mask%20Group%203%402x.png" alt="Digital wallet for Mahindra Comviva" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="row-body">
+        <span class="label">fintech / mobile payments</span>
+        <h3 class="row-title">Solving problems with a digital wallet<span class="soon">write-up soon</span></h3>
+        <p class="row-desc">A white-label digital wallet for Mahindra Comviva, at the intersection of mobile payments and financial inclusion.</p>
+      </div>
+      <span class="arrow" aria-hidden="true">&rarr;</span>
+    </a>
+    <a class="row" href="projects/spirent.html">
+      <div class="row-thumb"><img src="https://static.wixstatic.com/media/1bec6e_6e5fa013fda84ee49d2dfbcdabde8cea~mv2.png/v1/fill/w_627,h_336,al_c,lg_1,q_85,enc_avif,quality_auto/Project%20-2.png" alt="Spirent network testing UX" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="row-body">
+        <span class="label">enterprise / ux</span>
+        <h3 class="row-title">Minimising user strain with UX<span class="soon">write-up soon</span></h3>
+        <p class="row-desc">Helping a network testing company reduce human discomfort and raise productivity across deployed devices and services.</p>
+      </div>
+      <span class="arrow" aria-hidden="true">&rarr;</span>
+    </a>
+  </div>
 </section>
 
-<div id="contact" class="contact-strip">
-  <div class="contact-left">
-    <p class="contact-eyebrow">Get in touch</p>
-    <h2 class="contact-headline reveal">Let's make<br>something<br><em>meaningful.</em></h2>
-    <p class="contact-sub reveal">Open to senior UX strategy, design leadership, and AI product design opportunities. Always happy to connect.</p>
-    <a href="mailto:sucharitaghosh26@gmail.com" class="contact-email reveal">sucharitaghosh26@gmail.com</a>
-  </div>
-  <div class="contact-right">
-    <div class="contact-detail reveal">
-      <p class="contact-detail-label">Location</p>
-      <p class="contact-detail-value">India</p>
-    </div>
-    <div class="contact-detail reveal">
-      <p class="contact-detail-label">LinkedIn</p>
-      <p class="contact-detail-value"><a href="https://www.linkedin.com/in/sucharitaghosh/" target="_blank">linkedin.com/in/sucharitaghosh</a></p>
-    </div>
-    <div class="contact-detail reveal">
-      <p class="contact-detail-label">Resume</p>
-      <p class="contact-detail-value"><a href="Sucharita-Ghosh-Resume.pdf" target="_blank">Download PDF</a></p>
+<section class="section about" id="about">
+  <div class="about-grid">
+    <p class="about-statement">I work where strategy meets craft: holding the big picture while <em>sweating the details.</em></p>
+    <div class="about-copy">
+      <p>In my 15-year multidisciplinary career, I have worked across systems design, interaction design, automotive UX, and design strategy.</p>
+      <p>I have led UX for Finance at JPMorganChase. Before that, I led strategic JAPAC engagements at Adobe's Digital Strategy and Solutions team, contributing to a 65% sales win rate and mentoring a team of designers.</p>
+      <p>I am most energised when designing for complex systems where clarity is hard-won.</p>
+      <ul class="awards">
+        <li><b>2020</b>Employee of the Year, Adobe</li>
+        <li><b>2019</b>Sales Achievement Award, Adobe</li>
+      </ul>
     </div>
   </div>
-</div>
+  <div class="timeline">
+      <div class="job"><div><div class="job-co">JPMorganChase</div><div class="label">jul 2022 – present</div></div><div class="job-role">VP UX Strategist, India</div><p>Led enterprise-scale design initiatives across Finance, modernising legacy tools and mentoring cross-functional teams.</p></div>
+      <div class="job"><div><div class="job-co">Adobe</div><div class="label">jan 2019 – jun 2022</div></div><div class="job-role">Lead UX Designer, India</div><p>Led strategic JAPAC engagements for major Financial Services and Technology clients. Managed a 4-person team, achieved 115% YoY delivery improvement, and directed rapid end-to-end redesigns including Coles Supermarkets with AR capabilities.</p></div>
+      <div class="job"><div><div class="job-co">Reliance Jio</div><div class="label">sep 2018 – dec 2018</div></div><div class="job-role">Design Manager, India</div><p>Established the future design vision for the Jio gig experience platform across TV, web, and mobile. Led a London-based design team and facilitated cross-functional workshops.</p></div>
+      <div class="job"><div><div class="job-co">Tata Elxsi</div><div class="label">apr 2012 – sep 2018</div></div><div class="job-role">Senior UX Designer, India</div><p>Drove design for Royal Dutch Shell's UK loyalty programme and led HMI entertainment features for Jaguar Land Rover, integrating new designs into production software stacks.</p></div>
+  </div>
+</section>
 
-<footer>
-  <p class="footer-copy">2026 Sucharita Ghosh. All rights reserved.</p>
-  <p class="footer-name">Sucharita Ghosh - UX Design Strategist</p>
-</footer>
+<section class="section contact" id="contact">
+  <span class="label">contact</span>
+  <h2>Let's make it <span>clear.</span></h2>
+  <p class="contact-sub">Open to senior UX strategy, design leadership, and AI product design opportunities. Always happy to connect.</p>
+  <a class="contact-mail" href="mailto:sucharitaghosh26@gmail.com">sucharitaghosh26@gmail.com</a>
+  <div class="contact-links">
+    <a class="pill solid" href="mailto:sucharitaghosh26@gmail.com">Email me</a>
+    <a class="pill" href="https://www.linkedin.com/in/sucharitaghosh/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="pill" href="Sucharita-Ghosh-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+  </div>
+</section>
 
-<script>
-  var cursor = document.getElementById('cursor');
-  var ring = document.getElementById('cursor-ring');
-  var mx = 0, my = 0, rx = 0, ry = 0;
-  document.addEventListener('mousemove', function(e) {
-    mx = e.clientX; my = e.clientY;
-    cursor.style.left = mx + 'px';
-    cursor.style.top = my + 'px';
-  });
-  function animRing() {
-    rx += (mx - rx) * 0.12;
-    ry += (my - ry) * 0.12;
-    ring.style.left = rx + 'px';
-    ring.style.top = ry + 'px';
-    requestAnimationFrame(animRing);
-  }
-  animRing();
-  var links = document.querySelectorAll('a, button');
-  for (var i = 0; i < links.length; i++) {
-    links[i].addEventListener('mouseenter', function() { cursor.style.width = '6px'; cursor.style.height = '6px'; ring.style.width = '52px'; ring.style.height = '52px'; });
-    links[i].addEventListener('mouseleave', function() { cursor.style.width = '10px'; cursor.style.height = '10px'; ring.style.width = '36px'; ring.style.height = '36px'; });
-  }
-  var nav = document.getElementById('nav');
-  window.addEventListener('scroll', function() {
-    if (window.scrollY > 30) { nav.classList.add('scrolled'); } else { nav.classList.remove('scrolled'); }
-  });
-  var reveals = document.querySelectorAll('.reveal');
-  function revealAll() {
-    for (var i = 0; i < reveals.length; i++) {
-      reveals[i].classList.add('visible');
-    }
-  }
-  if ('IntersectionObserver' in window) {
-    var observer = new IntersectionObserver(function(entries) {
-      entries.forEach(function(entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.05, rootMargin: '0px 0px -30px 0px' });
-    for (var j = 0; j < reveals.length; j++) {
-      observer.observe(reveals[j]);
-    }
-  } else {
-    revealAll();
-  }
-  setTimeout(revealAll, 2000);
-</script>
+<footer><span>&copy; 2026 Sucharita Ghosh</span><span>Based in India</span></footer>
+
 </body>
 </html>
