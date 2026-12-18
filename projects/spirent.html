@@ -5,46 +5,48 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Minimising User Strain with UX | Sucharita Ghosh</title>
 <meta name="description" content="Helping a network testing company reduce human discomfort and raise productivity, making it easier to surface and resolve issues across deployed devices and services.">
-<meta name="theme-color" content="#f5f3ee">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121212'/%3E%3Cpath d='M10 34c6-22 12 18 18-2s8-14 12 2' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M40 34h14' stroke='%232437ff' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0c'/%3E%3Cpath d='M10 34c6-22 12 18 18-2s8-14 12 2' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M40 34h14' stroke='%239aa4ff' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 
-<nav>
-  <a class="brand" href="../index.html"><svg viewBox="0 0 38 22" aria-hidden="true"><path d="M1 11C5 1 9 21 13 11S19 1 22 12 26 11 26 11" fill="none" stroke="#121212" stroke-width="1.4" stroke-linecap="round"/><path d="M26 11H37" fill="none" stroke="#2437ff" stroke-width="3" stroke-linecap="round"/></svg>Sucharita Ghosh</a>
-  <ul class="nav-links">
-    <li><a href="../index.html#work">Work</a></li>
-    <li><a href="../index.html#about">About</a></li>
-    <li class="hide-sm"><a href="../Sucharita-Ghosh-Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
-    <li><a class="pill solid" href="mailto:sucharitaghosh26@gmail.com">Email me</a></li>
-  </ul>
+<header class="bar">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 38 22" aria-hidden="true"><path d="M1 11C5 1 9 21 13 11S19 1 22 12 26 11 26 11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M26 11H37" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sucharita Ghosh</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="overlay"><span>Menu</span><i></i></button>
+</header>
+<nav class="overlay" id="overlay" aria-label="Main">
+  <a href="../index.html#work">Work</a>
+  <a href="../index.html#about">About</a>
+  <a href="../index.html#contact">Contact</a>
+  <a href="../Sucharita-Ghosh-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+  <small>sucharitaghosh26@gmail.com</small>
 </nav>
 
-<header class="case-top">
-  <a href="../index.html#work" class="back">&larr; all work</a>
+<header class="case-hero">
+  <a href="../index.html#work" class="back">&larr; All work</a>
   <div class="case-tags"><span>UX</span><span>Enterprise</span></div>
-  <h1 class="case-title">Minimising User Strain with UX</h1>
+  <h1 class="case-h1">Minimising User Strain with UX</h1>
   <p class="case-lede">Helping a network testing company reduce human discomfort and raise productivity, making it easier to surface and resolve issues across deployed devices and services.</p>
 </header>
 
 <figure class="case-cover"><img src="https://static.wixstatic.com/media/1bec6e_6e5fa013fda84ee49d2dfbcdabde8cea~mv2.png/v1/fill/w_627,h_336,al_c,lg_1,q_85,enc_avif,quality_auto/Project%20-2.png" alt="Minimising User Strain with UX cover" onerror="this.style.display='none'"></figure>
 
-<section class="facts"><div class="fact"><span class="label">client</span><p>Spirent</p></div><div class="fact"><span class="label">sector</span><p>Network testing, enterprise</p></div></section>
+<section class="facts"><div class="fact"><span class="eyebrow">Client</span><p>Spirent</p></div><div class="fact"><span class="eyebrow">Sector</span><p>Network testing, enterprise</p></div></section>
 
 
 <aside class="aside"><b>Full case study coming soon</b>The detailed write-up for this project is on its way.</aside>
 
 
 <a href="jaguar-landrover.html" class="next">
-  <span class="label">next project</span>
+  <span class="eyebrow">Next project</span>
   <p class="next-title">Personalising a Self-Learning Car</p>
 </a>
 
-<footer><span>&copy; 2026 Sucharita Ghosh</span><span>Based in India</span></footer>
-
+<footer class="foot"><span>&copy; 2026 Sucharita Ghosh</span><span>Based in India</span></footer>
+<script src="../site.js"></script>
 </body>
 </html>

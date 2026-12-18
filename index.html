@@ -6,131 +6,143 @@
 <title>Sucharita Ghosh | UX Design Strategist</title>
 <meta name="description" content="Sucharita Ghosh is a UX design strategist with 15 years across design systems, automotive HMI and finance, turning complexity into clarity.">
 <meta property="og:title" content="Sucharita Ghosh | UX Design Strategist">
-<meta property="og:description" content="Transforming complexity into clarity through design systems and cross-product alignment.">
+<meta property="og:description" content="Sucharita Ghosh is a UX design strategist with 15 years across design systems, automotive HMI and finance, turning complexity into clarity.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#f5f3ee">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121212'/%3E%3Cpath d='M10 34c6-22 12 18 18-2s8-14 12 2' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M40 34h14' stroke='%232437ff' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0c'/%3E%3Cpath d='M10 34c6-22 12 18 18-2s8-14 12 2' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M40 34h14' stroke='%239aa4ff' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.className='js'</script>
 </head>
 <body>
-
-<nav>
-  <a class="brand" href="#top"><svg viewBox="0 0 38 22" aria-hidden="true"><path d="M1 11C5 1 9 21 13 11S19 1 22 12 26 11 26 11" fill="none" stroke="#121212" stroke-width="1.4" stroke-linecap="round"/><path d="M26 11H37" fill="none" stroke="#2437ff" stroke-width="3" stroke-linecap="round"/></svg>Sucharita Ghosh</a>
-  <ul class="nav-links">
-    <li><a href="#work">Work</a></li>
-    <li><a href="#about">About</a></li>
-    <li class="hide-sm"><a href="Sucharita-Ghosh-Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
-    <li><a class="pill solid" href="mailto:sucharitaghosh26@gmail.com">Email me</a></li>
-  </ul>
+<header class="bar">
+  <a class="brand" href="#top"><svg viewBox="0 0 38 22" aria-hidden="true"><path d="M1 11C5 1 9 21 13 11S19 1 22 12 26 11 26 11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M26 11H37" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sucharita Ghosh</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="overlay"><span>Menu</span><i></i></button>
+</header>
+<nav class="overlay" id="overlay" aria-label="Main">
+  <a href="index.html#work">Work</a>
+  <a href="index.html#about">About</a>
+  <a href="index.html#contact">Contact</a>
+  <a href="Sucharita-Ghosh-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+  <small>sucharitaghosh26@gmail.com</small>
 </nav>
 
-<header class="hero" id="top">
-  <p class="label">ux design strategist / india</p>
-  <div class="hero-top">
-    <h1>Complexity in. <span class="clear">Clarity out.</span></h1>
-    <figure class="portrait"><img src="sucharita.jpg" alt="Portrait of Sucharita Ghosh" width="585" height="699"></figure>
-  </div>
-  <svg class="strand" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
-    <path class="tangle" pathLength="1" d="M0 110C60 10 140 210 200 110S300 0 340 120 420 230 470 100 560 10 600 130C640 230 700 40 740 110"/>
-    <path class="line" pathLength="1" d="M740 110H1180"/>
-    <circle cx="1186" cy="110" r="9"/>
+<section class="hero dark" id="top">
+  <svg class="strand" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true">
+    <path class="tangle" pathLength="1" d="M0 160C60 20 140 290 200 150S300 0 340 170 420 300 470 140 560 10 600 180C640 300 700 50 740 150"/>
+    <path class="line" pathLength="1" d="M740 150H1180"/>
+    <circle cx="1186" cy="150" r="8"/>
   </svg>
-  <div class="hero-grid">
+  <div class="hero-inner">
+    <p class="eyebrow" style="margin-bottom:1.2rem">Portfolio 2026</p>
+    <h1>Complexity in. <em>Clarity out.</em></h1>
+    <div class="hero-sub">
+      <p>Transforming complexity into clarity through design systems and cross-product alignment.</p>
+    </div>
+    <a class="hero-cta" href="#work">View selected work &darr;</a>
+  </div>
+  <div class="logos" aria-label="Places I have worked">
+    <span>JPMorganChase</span><span>Adobe</span><span>Jaguar Land Rover</span><span>Coles</span><span>Reliance Jio</span><span>Shell</span><span>Tata Elxsi</span>
+  </div>
+</section>
+
+<section class="block light" id="story">
+  <div class="intro-grid">
     <div>
-      <p class="hero-lead">Transforming complexity into clarity through design systems and cross-product alignment.</p>
-      <div class="hero-actions">
-        <a class="pill solid" href="#work">See the work</a>
-        <a class="pill" href="Sucharita-Ghosh-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      <p class="eyebrow rv">UX design strategist, India</p>
+      <h2 class="big rv" style="margin-top:1.2rem">Fifteen years of making complex systems <em>feel simple.</em></h2>
+      <div class="intro-copy rv">
+        <p>In my multidisciplinary career I have worked across systems design, interaction design, automotive UX, and design strategy.</p>
+        <p>Today I lead UX for Finance at JPMorganChase. Before that, I led strategic JAPAC engagements at Adobe, contributing to a 65% sales win rate while mentoring a team of designers.</p>
+        <p>I am most energised when designing for complex systems where clarity is hard-won.</p>
       </div>
+      <a class="link-arrow rv" href="#experience">My story</a>
     </div>
-    <ul class="spec">
-      <li><span class="label">now</span><span>VP UX Strategist, Finance, JPMorganChase</span></li>
-      <li><span class="label">before</span><span>Adobe, Reliance Jio, Tata Elxsi</span></li>
-      <li><span class="label">experience</span><span>15 years across finance, retail, automotive and telecom</span></li>
-      <li><span class="label">focus</span><span>Design systems, strategy, cross-product alignment</span></li>
-    </ul>
-  </div>
-</header>
-
-<section class="section" id="work">
-  <div class="section-head"><h2>Selected work</h2><span class="label">4 projects</span></div>
-  <div class="rows">
-    <a class="row" href="projects/jaguar-landrover.html">
-      <div class="row-thumb"><img src="https://static.wixstatic.com/media/1bec6e_eb12ad425a2748d9aedecfef974de17c~mv2.png/v1/crop/x_11,y_70,w_1098,h_590/fill/w_627,h_336,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Rectangle%205.png" alt="Jaguar Land Rover infotainment" loading="lazy" onerror="this.style.display='none'"></div>
-      <div class="row-body">
-        <span class="label">automotive HMI / research / prototyping</span>
-        <h3 class="row-title">Personalising a self-learning car</h3>
-        <p class="row-desc">Designed the infotainment system of the future for Jaguar Land Rover, changing how drivers interact with automotive HMI.</p>
-      </div>
-      <span class="arrow" aria-hidden="true">&rarr;</span>
-    </a>
-    <a class="row" href="projects/coles-supermarket.html">
-      <div class="row-thumb"><img src="https://static.wixstatic.com/media/1bec6e_0006ae1c0968421e8aa593e1f13763b0~mv2.png/v1/crop/x_0,y_27,w_2180,h_1170/fill/w_627,h_336,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screenshot%202020-10-24%20at%207_02_11%20pm.png" alt="Coles Supermarkets prototype" loading="lazy" onerror="this.style.display='none'"></div>
-      <div class="row-body">
-        <span class="label">retail / strategy / AR</span>
-        <h3 class="row-title">Revolutionising digital retail</h3>
-        <p class="row-desc">A strategy-led redesign for Coles Supermarkets Australia, from first prototype to executive buy-in.</p>
-      </div>
-      <span class="arrow" aria-hidden="true">&rarr;</span>
-    </a>
-    <a class="row" href="projects/mobiquity.html">
-      <div class="row-thumb"><img src="https://static.wixstatic.com/media/1bec6e_62e47a3ab9954ce3bfb8ab64d4bfcb47~mv2_d_3840_1528_s_2.png/v1/crop/x_109,y_0,w_2848,h_1528/fill/w_627,h_336,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Mask%20Group%203%402x.png" alt="Digital wallet for Mahindra Comviva" loading="lazy" onerror="this.style.display='none'"></div>
-      <div class="row-body">
-        <span class="label">fintech / mobile payments</span>
-        <h3 class="row-title">Solving problems with a digital wallet<span class="soon">write-up soon</span></h3>
-        <p class="row-desc">A white-label digital wallet for Mahindra Comviva, at the intersection of mobile payments and financial inclusion.</p>
-      </div>
-      <span class="arrow" aria-hidden="true">&rarr;</span>
-    </a>
-    <a class="row" href="projects/spirent.html">
-      <div class="row-thumb"><img src="https://static.wixstatic.com/media/1bec6e_6e5fa013fda84ee49d2dfbcdabde8cea~mv2.png/v1/fill/w_627,h_336,al_c,lg_1,q_85,enc_avif,quality_auto/Project%20-2.png" alt="Spirent network testing UX" loading="lazy" onerror="this.style.display='none'"></div>
-      <div class="row-body">
-        <span class="label">enterprise / ux</span>
-        <h3 class="row-title">Minimising user strain with UX<span class="soon">write-up soon</span></h3>
-        <p class="row-desc">Helping a network testing company reduce human discomfort and raise productivity across deployed devices and services.</p>
-      </div>
-      <span class="arrow" aria-hidden="true">&rarr;</span>
-    </a>
+    <figure class="rv">
+      <div class="portrait"><img src="sucharita.jpg" alt="Portrait of Sucharita Ghosh" width="585" height="699"></div>
+    </figure>
   </div>
 </section>
 
-<section class="section about" id="about">
-  <div class="about-grid">
-    <p class="about-statement">I work where strategy meets craft: holding the big picture while <em>sweating the details.</em></p>
-    <div class="about-copy">
-      <p>In my 15-year multidisciplinary career, I have worked across systems design, interaction design, automotive UX, and design strategy.</p>
-      <p>I have led UX for Finance at JPMorganChase. Before that, I led strategic JAPAC engagements at Adobe's Digital Strategy and Solutions team, contributing to a 65% sales win rate and mentoring a team of designers.</p>
-      <p>I am most energised when designing for complex systems where clarity is hard-won.</p>
-      <ul class="awards">
-        <li><b>2020</b>Employee of the Year, Adobe</li>
-        <li><b>2019</b>Sales Achievement Award, Adobe</li>
-      </ul>
-    </div>
+<section class="block dark" id="work">
+  <div class="work-head">
+    <div><p class="eyebrow rv">Selected work</p><h2 class="big rv" style="margin-top:1rem">Business challenges, <em>shaped into design.</em></h2></div>
   </div>
+  <a class="case rv" href="projects/jaguar-landrover.html">
+    <div class="case-img"><img src="https://static.wixstatic.com/media/1bec6e_eb12ad425a2748d9aedecfef974de17c~mv2.png/v1/crop/x_11,y_70,w_1098,h_590/fill/w_627,h_336,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Rectangle%205.png" alt="Personalising a self-learning car" loading="lazy" onerror="this.style.display='none'"></div>
+    <div class="case-row">
+      <span class="case-num">01</span>
+      <div><span class="eyebrow case-cat">Automotive HMI</span><h3 class="case-title">Personalising a self-learning car</h3></div>
+      <div><p class="case-desc">Designed the infotainment system of the future for Jaguar Land Rover, from home media and connectivity to personalisation.</p><p class="case-out">Wrote the Feature Requirements Document that set the personalisation roadmap.</p><span class="case-go">View case</span></div>
+    </div>
+  </a>
+  <a class="case rv" href="projects/coles-supermarket.html">
+    <div class="case-img"><img src="https://static.wixstatic.com/media/1bec6e_0006ae1c0968421e8aa593e1f13763b0~mv2.png/v1/crop/x_0,y_27,w_2180,h_1170/fill/w_627,h_336,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screenshot%202020-10-24%20at%207_02_11%20pm.png" alt="Revolutionising digital retail" loading="lazy" onerror="this.style.display='none'"></div>
+    <div class="case-row">
+      <span class="case-num">02</span>
+      <div><span class="eyebrow case-cat">Retail strategy</span><h3 class="case-title">Revolutionising digital retail</h3></div>
+      <div><p class="case-desc">A strategy-led redesign for Coles Supermarkets Australia, taken from first prototype to executive buy-in.</p><p class="case-out">Led to a USD $1.3M deal and a long-term partnership.</p><span class="case-go">View case</span></div>
+    </div>
+  </a>
+  <a class="case rv" href="projects/mobiquity.html">
+    <div class="case-img"><img src="https://static.wixstatic.com/media/1bec6e_62e47a3ab9954ce3bfb8ab64d4bfcb47~mv2_d_3840_1528_s_2.png/v1/crop/x_109,y_0,w_2848,h_1528/fill/w_627,h_336,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Mask%20Group%203%402x.png" alt="Solving problems with a digital wallet" loading="lazy" onerror="this.style.display='none'"></div>
+    <div class="case-row">
+      <span class="case-num">03</span>
+      <div><span class="eyebrow case-cat">Fintech</span><h3 class="case-title">Solving problems with a digital wallet<span class="soon">write-up soon</span></h3></div>
+      <div><p class="case-desc">A white-label digital wallet for Mahindra Comviva, at the intersection of mobile payments and financial inclusion.</p><span class="case-go">View case</span></div>
+    </div>
+  </a>
+  <a class="case rv" href="projects/spirent.html">
+    <div class="case-img"><img src="https://static.wixstatic.com/media/1bec6e_6e5fa013fda84ee49d2dfbcdabde8cea~mv2.png/v1/fill/w_627,h_336,al_c,lg_1,q_85,enc_avif,quality_auto/Project%20-2.png" alt="Minimising user strain with UX" loading="lazy" onerror="this.style.display='none'"></div>
+    <div class="case-row">
+      <span class="case-num">04</span>
+      <div><span class="eyebrow case-cat">Enterprise UX</span><h3 class="case-title">Minimising user strain with UX<span class="soon">write-up soon</span></h3></div>
+      <div><p class="case-desc">Helping a network testing company reduce human discomfort and raise productivity across deployed devices and services.</p><span class="case-go">View case</span></div>
+    </div>
+  </a>
+</section>
+
+<section class="block light" id="method">
+  <p class="eyebrow rv">How I work</p>
+  <h2 class="big rv" style="margin-top:1rem">Context. Systems. <em>Alignment. Leadership.</em></h2>
+  <div class="pillars rv">
+    <div class="pillar"><span>i</span><b>Context</b><p>Start with the business problem and the people in it: research, benchmarking and stakeholder interviews before any screen.</p></div>
+    <div class="pillar"><span>ii</span><b>Systems</b><p>Design systems and shared patterns that let many products feel like one, and let teams move faster.</p></div>
+    <div class="pillar"><span>iii</span><b>Alignment</b><p>Prototypes, journeys and workshops that get engineering, product and executives pointing the same way.</p></div>
+    <div class="pillar"><span>iv</span><b>Leadership</b><p>Mentoring designers and leading cross-functional teams, from a 4-person team at Adobe to enterprise initiatives in Finance.</p></div>
+  </div>
+</section>
+
+<section class="block dark" id="about">
+  <p class="eyebrow rv" id="experience">Experience</p>
+  <h2 class="big rv" style="margin-top:1rem">From automotive HMI to <em>enterprise finance.</em></h2>
   <div class="timeline">
-      <div class="job"><div><div class="job-co">JPMorganChase</div><div class="label">jul 2022 – present</div></div><div class="job-role">VP UX Strategist, India</div><p>Led enterprise-scale design initiatives across Finance, modernising legacy tools and mentoring cross-functional teams.</p></div>
-      <div class="job"><div><div class="job-co">Adobe</div><div class="label">jan 2019 – jun 2022</div></div><div class="job-role">Lead UX Designer, India</div><p>Led strategic JAPAC engagements for major Financial Services and Technology clients. Managed a 4-person team, achieved 115% YoY delivery improvement, and directed rapid end-to-end redesigns including Coles Supermarkets with AR capabilities.</p></div>
-      <div class="job"><div><div class="job-co">Reliance Jio</div><div class="label">sep 2018 – dec 2018</div></div><div class="job-role">Design Manager, India</div><p>Established the future design vision for the Jio gig experience platform across TV, web, and mobile. Led a London-based design team and facilitated cross-functional workshops.</p></div>
-      <div class="job"><div><div class="job-co">Tata Elxsi</div><div class="label">apr 2012 – sep 2018</div></div><div class="job-role">Senior UX Designer, India</div><p>Drove design for Royal Dutch Shell's UK loyalty programme and led HMI entertainment features for Jaguar Land Rover, integrating new designs into production software stacks.</p></div>
+    <div class="job rv"><div><div class="job-co">JPMorganChase</div><small>Jul 2022 to present</small></div><div class="job-role">VP UX Strategist, India</div><p>Led enterprise-scale design initiatives across Finance, modernising legacy tools and mentoring cross-functional teams.</p></div>
+    <div class="job rv"><div><div class="job-co">Adobe</div><small>Jan 2019 to Jun 2022</small></div><div class="job-role">Lead UX Designer, India</div><p>Led strategic JAPAC engagements for major Financial Services and Technology clients. Managed a 4-person team, achieved 115% YoY delivery improvement, and directed rapid end-to-end redesigns including Coles Supermarkets with AR capabilities.</p></div>
+    <div class="job rv"><div><div class="job-co">Reliance Jio</div><small>Sep 2018 to Dec 2018</small></div><div class="job-role">Design Manager, India</div><p>Established the future design vision for the Jio gig experience platform across TV, web, and mobile. Led a London-based design team and facilitated cross-functional workshops.</p></div>
+    <div class="job rv"><div><div class="job-co">Tata Elxsi</div><small>Apr 2012 to Sep 2018</small></div><div class="job-role">Senior UX Designer, India</div><p>Drove design for Royal Dutch Shell's UK loyalty programme and led HMI entertainment features for Jaguar Land Rover, integrating new designs into production software stacks.</p></div>
   </div>
+  <ul class="awards rv">
+    <li><b>2020</b>Employee of the Year, Adobe</li>
+    <li><b>2019</b>Sales Achievement Award, Adobe</li>
+  </ul>
 </section>
 
-<section class="section contact" id="contact">
-  <span class="label">contact</span>
-  <h2>Let's make it <span>clear.</span></h2>
-  <p class="contact-sub">Open to senior UX strategy, design leadership, and AI product design opportunities. Always happy to connect.</p>
-  <a class="contact-mail" href="mailto:sucharitaghosh26@gmail.com">sucharitaghosh26@gmail.com</a>
-  <div class="contact-links">
-    <a class="pill solid" href="mailto:sucharitaghosh26@gmail.com">Email me</a>
-    <a class="pill" href="https://www.linkedin.com/in/sucharitaghosh/" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="pill" href="Sucharita-Ghosh-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+<section class="block light contact" id="contact">
+  <p class="eyebrow rv">Contact</p>
+  <h2 class="big rv" style="margin-top:1rem">Open to senior UX strategy and design leadership. <em>Let's talk.</em></h2>
+  <div class="contact-actions rv">
+    <a class="btn solid" href="mailto:sucharitaghosh26@gmail.com">Email me</a>
+    <button class="btn" id="copyMail" data-mail="sucharitaghosh26@gmail.com" type="button">Copy email</button>
+    <a class="btn" href="https://www.linkedin.com/in/sucharitaghosh/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="Sucharita-Ghosh-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
   </div>
+  <p class="contact-mail rv"><a href="mailto:sucharitaghosh26@gmail.com">sucharitaghosh26@gmail.com</a></p>
 </section>
 
-<footer><span>&copy; 2026 Sucharita Ghosh</span><span>Based in India</span></footer>
-
+<footer class="foot"><span>&copy; 2026 Sucharita Ghosh</span><span>Based in India</span></footer>
+<script src="site.js"></script>
 </body>
 </html>
