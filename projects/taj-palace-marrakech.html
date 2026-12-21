@@ -9,7 +9,7 @@
   <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans, JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500&family=Inter:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
   <style>
     /* =====================================================================
@@ -1399,6 +1399,16 @@
     .ctx-row figure{margin:0}.ctx-row img{width:100%;height:210px;object-fit:cover;display:block}
     @media (max-width:760px){.ctx-row.c3,.ctx-row.c4{grid-template-columns:repeat(2,1fr)}.ctx-row img{height:150px}}
     @media (max-width:760px){.app-trio,.explore-grid{grid-template-columns:1fr}.explore-grid img{height:auto;max-height:260px}}
+    /* site-wide header */
+    .site-nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(11,11,12,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.1);font-family:'Inter',system-ui,sans-serif}
+    .site-nav-in{max-width:1440px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:20px 48px}
+    .site-brand{display:flex;align-items:center;gap:12px;color:#f6f4ef;text-decoration:none;font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:500;letter-spacing:.04em}
+    .site-brand img{width:36px;height:36px;border-radius:50%;object-fit:cover}
+    .site-links{display:flex;gap:40px;font-size:14px}
+    .site-links a{color:rgba(255,255,255,.6);text-decoration:none;padding-bottom:4px;transition:color .2s}
+    .site-links a:hover{color:#f6f4ef}
+    .site-links a.on{color:#f6f4ef;font-weight:500;border-bottom:1px solid #cd4025}
+    @media(max-width:768px){.site-nav-in{padding:16px 24px}.site-brand span{display:none}.site-links{gap:20px;font-size:12px}}
   </style>
 </head>
 <body>
@@ -1406,7 +1416,8 @@
   <!-- =====================================================================
        1. STICKY MINIMAL TOP BAR
        ===================================================================== -->
-  <header class="topbar" id="topbar" role="banner">
+  <nav class="site-nav"><div class="site-nav-in"><a href="../index.html" class="site-brand"><img src="../images/avatar.png" alt="" width="36" height="36"><span>Sucharita Ghosh</span></a><div class="site-links"><a href="../index.html">Home</a><a href="../index.html#work" class="on">Work</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></div></div></nav>
+  <header class="topbar" id="topbar" role="banner" style="display:none">
     <div class="topbar-inner">
       <div class="topbar-left">
         <a href="../index.html#work" class="topbar-back" aria-label="Back to Portfolio">
@@ -1465,12 +1476,12 @@
         <span class="hero-eyebrow">Archival Diploma Case Study · Tata Elxsi × MITID Pune · 2011–2012</span>
         <h1 class="hero-title">Translating Heritage Across Borders</h1>
         <p class="hero-subtitle">
-          A cross-cultural visual identity and wayfinding system bridging Indian luxury hospitality and Moroccan architectural craft.
+          A cross-cultural visual identity bridging Indian luxury hospitality and Moroccan architectural craft.
         </p>
       </div>
 
       <div class="hero-footer-bar">
-        <span>Selected Direction: Kaleidoscope (Eight-Pointed Star)</span>
+        <span>Branding project · Concept pitch</span>
         <a href="#metadata" class="hero-scroll-link">
           <span>Scroll to explore</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -1488,7 +1499,7 @@
         <div class="meta-grid">
           <div class="meta-cell">
             <div class="meta-label">Role</div>
-            <div class="meta-value">Lead Concept Designer (Identity); Contributing Designer (Wayfinding &amp; Site Map)</div>
+            <div class="meta-value">Lead Concept Designer (Identity)</div>
           </div>
           <div class="meta-cell">
             <div class="meta-label">Timeline</div>
@@ -1496,11 +1507,11 @@
           </div>
           <div class="meta-cell">
             <div class="meta-label">Tools &amp; Methods</div>
-            <div class="meta-value">Illustrator, InDesign, Photoshop, Brand Audit, Print Spec, Wayfinding</div>
+            <div class="meta-value">Illustrator, InDesign, Photoshop, Brand Audit, Print Spec</div>
           </div>
           <div class="meta-cell">
             <div class="meta-label">Outcome</div>
-            <div class="meta-value">33-slide concept pitch &rarr; live Taj Hotels engagement &amp; early lobby site-map layouts</div>
+            <div class="meta-value">33-slide concept pitch &rarr; live Taj Hotels engagement</div>
           </div>
         </div>
       </div>
@@ -1529,7 +1540,7 @@
             </blockquote>
 
             <div class="nda-callout">
-              <strong>Archival &amp; Scope Note:</strong> Selected deliverables are abstracted or reconstructed as vector editorial plates in accordance with Tata Elxsi and IHCL confidentiality agreements. My contribution spans the identity pitch system, collateral explorations, and initial live signage/site-map layouts prior to the end of my December 2011 internship. <em>(Historical note: the property opened in July 2013; IHCL exited its management contract in September 2014.)</em>
+              <strong>Archival &amp; Scope Note:</strong> Selected deliverables are abstracted or reconstructed as vector editorial plates in accordance with Tata Elxsi and IHCL confidentiality agreements. My contribution spans the identity pitch system and collateral explorations prior to the end of my December 2011 internship. <em>(Historical note: the property opened in July 2013; IHCL exited its management contract in September 2014.)</em>
             </div>
           </div>
         </div>
@@ -1670,442 +1681,6 @@
           </figure>
         </div>
 
-        <!-- GALLERY B: 2-UP PAIR (FIG. 02 & FIG. 03) -->
-        <div class="gallery-block gallery-grid-2 reveal">
-          <!-- Left: FIG. 02 -->
-          <figure class="plate-card" style="margin: 0;" data-lightbox-id="fig-02">
-            <div class="plate-frame" onclick="openLightbox('fig-02')">
-              <button class="plate-expand-btn" type="button" aria-label="Expand Figure 02">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
-              </button>
-              <div class="plate-visual" id="visual-fig-02">
-                <svg viewBox="0 0 560 400" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Place and Semiotic Synthesis Diagram">
-                  <rect width="560" height="400" fill="#FBF8F3"/>
-                  <text x="36" y="42" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.8" fill="#765A2E">SEMIOTIC BRIDGE · MARRAKECH ↔ INDIA</text>
-                  <text x="36" y="76" font-family="Cormorant Garamond, serif" font-size="18" font-weight="600" fill="#9E6240">Marrakech “Red City”</text>
-                  <text x="330" y="76" font-family="Cormorant Garamond, serif" font-size="18" font-weight="600" fill="#6E1A24">Taj Palace Parallels</text>
-                  <line x1="36" y1="88" x2="524" y2="88" stroke="rgba(31,24,21,0.12)" stroke-width="1"/>
-
-                  <!-- Rows -->
-                  <g font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#1F1815">
-                    <text x="36" y="132">Sandstone Kasbahs &amp; Ksars</text>
-                    <line x1="226" y1="128" x2="312" y2="128" stroke="#B08D57" stroke-width="1.2" stroke-dasharray="3 3"/>
-                    <circle cx="269" cy="128" r="3" fill="#B08D57"/>
-                    <text x="330" y="132">Mughal Arches &amp; Forts</text>
-
-                    <text x="36" y="182">Courtyard Riads &amp; Hammams</text>
-                    <line x1="226" y1="178" x2="312" y2="178" stroke="#B08D57" stroke-width="1.2" stroke-dasharray="3 3"/>
-                    <circle cx="269" cy="178" r="3" fill="#B08D57"/>
-                    <text x="330" y="182">Palace Charbagh &amp; Water</text>
-
-                    <text x="36" y="232" font-weight="600" fill="#6E1A24">Zellige Mosaic Tilework</text>
-                    <line x1="226" y1="228" x2="312" y2="228" stroke="#6E1A24" stroke-width="1.4"/>
-                    <circle cx="269" cy="228" r="4" fill="#6E1A24"/>
-                    <text x="330" y="232" font-weight="600" fill="#6E1A24">Jali Screens &amp; Stone Inlay</text>
-
-                    <text x="36" y="282">Pierced Brass Lanterns</text>
-                    <line x1="226" y1="278" x2="312" y2="278" stroke="#B08D57" stroke-width="1.2" stroke-dasharray="3 3"/>
-                    <circle cx="269" cy="278" r="3" fill="#B08D57"/>
-                    <text x="330" y="282">Hanging Palace Lamps</text>
-
-                    <text x="36" y="332">Mint Tea &amp; Saffron Rituals</text>
-                    <line x1="226" y1="328" x2="312" y2="328" stroke="#B08D57" stroke-width="1.2" stroke-dasharray="3 3"/>
-                    <circle cx="269" cy="328" r="3" fill="#B08D57"/>
-                    <text x="330" y="332">Atithi Devo Bhava Welcome</text>
-                  </g>
-                </svg>
-              </div>
-            </div>
-            <figcaption class="plate-caption">
-              <span class="plate-fig">FIG. 02 · Place &amp; Semiotic Synthesis</span>
-              <span class="plate-source">Redrawn from the 2011 pitch deck (pp. 10–11)</span>
-            </figcaption>
-          </figure>
-
-          <!-- Right: FIG. 03 -->
-          <figure class="plate-card" style="margin: 0;" data-lightbox-id="fig-03">
-            <div class="plate-frame" onclick="openLightbox('fig-03')">
-              <button class="plate-expand-btn" type="button" aria-label="Expand Figure 03">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
-              </button>
-              <div class="plate-visual" id="visual-fig-03">
-                <svg viewBox="0 0 560 400" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Local Competitive Landscape Positioning Matrix">
-                  <rect width="560" height="400" fill="#FBF8F3"/>
-                  <text x="36" y="42" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.8" fill="#765A2E">MARRAKECH COMPETITIVE POSITIONING</text>
-                  <!-- Axes -->
-                  <line x1="280" y1="74" x2="280" y2="348" stroke="rgba(31,24,21,0.22)" stroke-width="1"/>
-                  <line x1="68" y1="210" x2="492" y2="210" stroke="rgba(31,24,21,0.22)" stroke-width="1"/>
-                  <text x="280" y="66" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#72645B">GRAND PALACE SCALE</text>
-                  <text x="280" y="366" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#72645B">BOUTIQUE INTIMACY</text>
-                  <text x="64" y="204" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#72645B">HERITAGE</text>
-                  <text x="496" y="204" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="9" fill="#72645B">CONTEMPORARY</text>
-
-                  <!-- Competitors -->
-                  <circle cx="176" cy="272" r="6" fill="#9E6240"/>
-                  <text x="176" y="294" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" fill="#544741">Riad Dar Ilham</text>
-
-                  <circle cx="142" cy="162" r="6" fill="#9E6240"/>
-                  <text x="142" y="182" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" fill="#544741">Les Jardins de la Médina</text>
-
-                  <circle cx="386" cy="148" r="7" fill="#3B3424"/>
-                  <text x="386" y="170" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" fill="#544741">Es Saadi</text>
-
-                  <circle cx="364" cy="284" r="5" fill="#9E6240"/>
-                  <text x="364" y="304" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" fill="#544741">Dar Aymwen</text>
-
-                  <circle cx="242" cy="242" r="5" fill="#9E6240"/>
-                  <text x="234" y="260" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" fill="#544741">Riad Dar Anika</text>
-
-                  <!-- Taj Palace Marrakech Opportunity -->
-                  <circle cx="204" cy="116" r="18" fill="rgba(110,26,36,0.12)" stroke="#6E1A24" stroke-dasharray="3 2"/>
-                  <circle cx="204" cy="116" r="7" fill="#6E1A24"/>
-                  <text x="230" y="114" font-family="Cormorant Garamond, serif" font-size="14" font-weight="600" fill="#6E1A24">Taj Palace Marrakech</text>
-                  <text x="230" y="128" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#765A2E">TARGET WHITESPACE</text>
-                </svg>
-              </div>
-            </div>
-            <figcaption class="plate-caption">
-              <span class="plate-fig">FIG. 03 · Local Competitive Landscape</span>
-              <span class="plate-source">Redrawn from the 2011 discovery audit</span>
-            </figcaption>
-          </figure>
-        </div>
-
-        <!-- GALLERY C: 1-UP 3-DIRECTION SHOWCASE (FIG. 04) -->
-        <div class="gallery-block reveal">
-          <figure class="plate-card" style="margin: 0;" data-lightbox-id="fig-04">
-            <div class="route-tabs" role="tablist" aria-label="Filter identity directions">
-              <button class="route-tab active" type="button" data-route="all" role="tab" aria-selected="true">All Routes</button>
-              <button class="route-tab" type="button" data-route="desert" role="tab" aria-selected="false">Desert Muse</button>
-              <button class="route-tab" type="button" data-route="kaleidoscope" role="tab" aria-selected="false">Kaleidoscope ★</button>
-              <button class="route-tab" type="button" data-route="ray" role="tab" aria-selected="false">Ray of Life</button>
-            </div>
-            <div class="routes-grid" id="visual-fig-04">
-              <!-- Route 1: Desert Muse -->
-              <div class="route-panel route-panel-desert" data-route-panel="desert">
-                <div>
-                  <div class="mono" style="font-size: 0.66rem; letter-spacing: 0.12em; color: #765A2E; margin-bottom: var(--s-4);">ROUTE 01</div>
-                  <img src="../images/taj-form-desert.jpg" alt="Desert Muse derived form: onion domes and horseshoe arches" loading="lazy" style="width:100%;height:150px;object-fit:contain;margin-bottom:var(--s-4);mix-blend-mode:multiply;">
-                  <h3 class="serif" style="font-size: 1.65rem; font-weight: 600; color: var(--ink-primary); margin: 0 0 var(--s-2);">Desert Muse</h3>
-                  <p style="font-size: 0.84rem; color: var(--ink-secondary); margin: 0;">Saharan dunes, kasbahs, and horseshoe arches linking Mughal domes to Marrakech&rsquo;s sandstone skyline.</p>
-                </div>
-                <div>
-                  <div class="route-swatches">
-                    <span class="swatch-dot" style="background: #E6D3A7;" title="Warm Sand #E6D3A7"></span>
-                    <span class="swatch-dot" style="background: #9E6240;" title="Desert Earth #9E6240"></span>
-                  </div>
-                  <p class="mono" style="font-size: 0.66rem; color: var(--ink-muted); margin: 10px 0 0;">Trade-off: Calm &amp; architectural, but quieter at small amenity scale.</p>
-                </div>
-              </div>
-
-              <!-- Route 2: Kaleidoscope (Selected) -->
-              <div class="route-panel route-panel-kaleidoscope" data-route-panel="kaleidoscope">
-                <div>
-                  <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--s-4);">
-                    <span class="mono" style="font-size: 0.66rem; letter-spacing: 0.12em; color: var(--brand-maroon);">ROUTE 02</span>
-                    <span class="route-badge">★ Selected</span>
-                  </div>
-                  <img src="../images/taj-form-kaleido.jpg" alt="Kaleidoscope derived form: eight-pointed zellige rosette" loading="lazy" style="width:100%;height:150px;object-fit:contain;margin-bottom:var(--s-4);mix-blend-mode:multiply;">
-                  <h3 class="serif" style="font-size: 1.65rem; font-weight: 600; color: var(--brand-maroon); margin: 0 0 var(--s-2);">Kaleidoscope</h3>
-                  <p style="font-size: 0.84rem; color: var(--ink-secondary); margin: 0;">Eight-pointed zellige star tessellation bridging Moroccan geometric mastery with Indian palace inlay.</p>
-                </div>
-                <div>
-                  <div class="route-swatches">
-                    <span class="swatch-dot" style="background: #F6F1E7;" title="Soft Ivory #F6F1E7"></span>
-                    <span class="swatch-dot" style="background: #6E1A24;" title="Royal Maroon #6E1A24"></span>
-                    <span class="swatch-dot" style="background: #B08D57;" title="Antique Gold #B08D57"></span>
-                  </div>
-                  <p class="mono" style="font-size: 0.66rem; color: var(--brand-maroon); margin: 10px 0 0;">Strongest modularity across micro-to-macro formats.</p>
-                </div>
-              </div>
-
-              <!-- Route 3: Ray of Life -->
-              <div class="route-panel route-panel-ray" data-route-panel="ray">
-                <div>
-                  <div class="mono" style="font-size: 0.66rem; letter-spacing: 0.12em; color: #3B3424; margin-bottom: var(--s-4);">ROUTE 03</div>
-                  <img src="../images/taj-form-lantern.jpg" alt="Ray of Life derived form: pierced Moroccan lanterns" loading="lazy" style="width:100%;height:150px;object-fit:contain;margin-bottom:var(--s-4);mix-blend-mode:multiply;">
-                  <h3 class="serif" style="font-size: 1.65rem; font-weight: 600; color: var(--ink-primary); margin: 0 0 var(--s-2);">Ray of Life</h3>
-                  <p style="font-size: 0.84rem; color: var(--ink-secondary); margin: 0;">Pierced Moroccan brass lanterns capturing nocturnal warmth, light play, and vertical palace drama.</p>
-                </div>
-                <div>
-                  <div class="route-swatches">
-                    <span class="swatch-dot" style="background: #3B3424;" title="Deep Olive #3B3424"></span>
-                    <span class="swatch-dot" style="background: #6E1A24;" title="Royal Maroon #6E1A24"></span>
-                    <span class="swatch-dot" style="background: #B08D57;" title="Antique Gold #B08D57"></span>
-                  </div>
-                  <p class="mono" style="font-size: 0.66rem; color: var(--ink-muted); margin: 10px 0 0;">Trade-off: Atmospheric drama, denser to simplify for embossing.</p>
-                </div>
-              </div>
-            </div>
-            <figcaption class="plate-caption">
-              <span class="plate-fig">FIG. 04 · Three Strategic Identity Routes</span>
-              <span class="plate-source">Derived forms from the 2011 concept pitch deck (Tata Elxsi)</span>
-            </figcaption>
-          </figure>
-        </div>
-
-        <!-- PULL QUOTE #2 -->
-        <blockquote class="pull-quote centered reveal">
-          <p>&ldquo;Kaleidoscope won because an eight-fold star remains crisp whether foil-stamped onto a matchbox or routed into sandstone signage.&rdquo;</p>
-        </blockquote>
-
-        <!-- GALLERY D: 2-UP PAIR (FIG. 05 & FIG. 06) -->
-        <div class="gallery-block reveal" id="exploration">
-          <figure class="plate-card" style="margin: 0;">
-            <div class="plate-frame"><div class="plate-visual"><div class="explore-grid">
-              <figure><img src="../images/taj-directions.jpg" alt="The three design directions side by side with business card applications" loading="lazy"><figcaption>The three directions together, with first card applications.</figcaption></figure>
-              <figure><img src="../images/taj-deriv-kaleido.jpg" alt="Exploration of eight-pointed zellige rosettes derived from Marrakech tilework" loading="lazy"><figcaption>Route 2 exploration: rosettes derived from zellige tilework, tested as one-colour and two-tone marks.</figcaption></figure>
-              <figure><img src="../images/taj-deriv-lantern.jpg" alt="Exploration of lantern silhouettes derived from Moroccan pierced lamps" loading="lazy"><figcaption>Route 3 exploration: lantern silhouettes simplified from pierced brass lamps.</figcaption></figure>
-              <figure><img src="../images/taj-palette-desert.jpg" alt="Desert Muse colour palette study" loading="lazy"><figcaption>Desert Muse palette: sand, brown and white.</figcaption></figure>
-              <figure><img src="../images/taj-palette-kaleido.jpg" alt="Kaleidoscope colour palette study" loading="lazy"><figcaption>Kaleidoscope palette: maroon, ivory and gold.</figcaption></figure>
-              <figure><img src="../images/taj-palette-lantern.jpg" alt="Ray of Life colour palette study" loading="lazy"><figcaption>Ray of Life palette: maroon, olive-espresso and gold.</figcaption></figure>
-            </div></div></div>
-            <figcaption class="plate-caption">
-              <span class="plate-fig">EXPLORATION · Derivation, form and colour studies</span>
-              <span class="plate-source">From the 2011 concept pitch deck (Tata Elxsi)</span>
-            </figcaption>
-          </figure>
-        </div>
-
-        <div class="gallery-block gallery-grid-2 reveal chapter-section" id="identity" data-chapter="04 · Identity System">
-          <!-- Left: FIG. 05 Construction Grid with Toggle -->
-          <figure class="plate-card" style="margin: 0;" data-lightbox-id="fig-05">
-            <div class="plate-toolbar">
-              <span class="mono" style="font-size: 0.68rem; color: var(--ink-muted); letter-spacing: 0.08em;">KHATAM / OCTAGRAM BUILD</span>
-              <button class="toggle-btn active" id="gridToggleBtn" type="button" aria-pressed="true">
-                <span>Construction Lines: ON</span>
-              </button>
-            </div>
-            <div class="plate-frame" onclick="openLightbox('fig-05')">
-              <button class="plate-expand-btn" type="button" aria-label="Expand Figure 05">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
-              </button>
-              <div class="plate-visual" id="visual-fig-05">
-                <svg viewBox="0 0 560 400" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Eight-Pointed Star Construction Grid Diagram">
-                  <rect width="560" height="400" fill="#FBF8F3"/>
-                  <!-- Construction Guides Group (Toggled by JS) -->
-                  <g id="constructionGuides" opacity="1" style="transition: opacity 0.3s ease;">
-                    <circle cx="280" cy="190" r="130" fill="none" stroke="#B08D57" stroke-width="0.9" stroke-dasharray="4 4"/>
-                    <circle cx="280" cy="190" r="92" fill="none" stroke="#B08D57" stroke-width="0.7"/>
-                    <line x1="120" y1="190" x2="440" y2="190" stroke="rgba(176,141,87,0.55)" stroke-width="0.75"/>
-                    <line x1="280" y1="40" x2="280" y2="340" stroke="rgba(176,141,87,0.55)" stroke-width="0.75"/>
-                    <line x1="170" y1="80" x2="390" y2="300" stroke="rgba(176,141,87,0.45)" stroke-width="0.7"/>
-                    <line x1="390" y1="80" x2="170" y2="300" stroke="rgba(176,141,87,0.45)" stroke-width="0.7"/>
-                    <text x="415" y="184" font-family="JetBrains Mono, monospace" font-size="9" fill="#765A2E">0°</text>
-                    <text x="286" y="54" font-family="JetBrains Mono, monospace" font-size="9" fill="#765A2E">90°</text>
-                    <text x="380" y="96" font-family="JetBrains Mono, monospace" font-size="9" fill="#765A2E">45°</text>
-                  </g>
-                  <!-- Two Overlaid Squares forming 8-pointed star -->
-                  <rect x="200" y="110" width="160" height="160" fill="none" stroke="#6E1A24" stroke-width="2.4"/>
-                  <rect x="200" y="110" width="160" height="160" transform="rotate(45 280 190)" fill="none" stroke="#6E1A24" stroke-width="2.4"/>
-                  <!-- Inner Octagon -->
-                  <polygon points="280,124 327,143 346,190 327,237 280,256 233,237 214,190 233,143" fill="rgba(110,26,36,0.06)" stroke="#B08D57" stroke-width="1.2"/>
-                  <circle cx="280" cy="190" r="14" fill="none" stroke="#6E1A24" stroke-width="1.4"/>
-                  <circle cx="280" cy="190" r="4" fill="#B08D57"/>
-
-                  <!-- 4-step strip caption inside SVG -->
-                  <g font-family="JetBrains Mono, monospace" font-size="9.5" fill="#544741" text-anchor="middle">
-                    <text x="86" y="368">1 · Base Circle</text>
-                    <text x="216" y="368">2 · Squares 0°/45°</text>
-                    <text x="346" y="368">3 · Inner Octagon</text>
-                    <text x="476" y="368" fill="#6E1A24" font-weight="500">4 · Khatam Emblem</text>
-                  </g>
-                </svg>
-              </div>
-            </div>
-            <figcaption class="plate-caption">
-              <span class="plate-fig">FIG. 05 · Eight-Pointed Star Construction Grid</span>
-              <span class="plate-source">Redrawn from the 2011 pitch deck (pp. 21–22)</span>
-            </figcaption>
-          </figure>
-
-          <!-- Right: FIG. 06 Click-to-Copy Palette -->
-          <figure class="plate-card" style="margin: 0;" data-lightbox-id="fig-06">
-            <div class="plate-toolbar">
-              <span class="mono" style="font-size: 0.68rem; color: var(--ink-muted); letter-spacing: 0.08em;">CLICK ANY SWATCH TO COPY HEX</span>
-              <span class="mono" style="font-size: 0.68rem; color: var(--accent-brass-text);">CMYK → WEB</span>
-            </div>
-            <div class="palette-list" id="visual-fig-06">
-              <button class="palette-row" type="button" data-hex="#6E1A24">
-                <span class="palette-chip" style="background: #6E1A24;"></span>
-                <span class="palette-info">
-                  <span class="palette-name">Royal Maroon</span>
-                  <span class="palette-meta">#6E1A24 · CMYK 32/97/75/40</span>
-                </span>
-                <span class="palette-copy-status">Copy Hex</span>
-              </button>
-
-              <button class="palette-row" type="button" data-hex="#F6F1E7">
-                <span class="palette-chip" style="background: #F6F1E7;"></span>
-                <span class="palette-info">
-                  <span class="palette-name">Soft Ivory</span>
-                  <span class="palette-meta">#F6F1E7 · CMYK 2/2/6/0</span>
-                </span>
-                <span class="palette-copy-status">Copy Hex</span>
-              </button>
-
-              <button class="palette-row" type="button" data-hex="#B08D57">
-                <span class="palette-chip" style="background: #B08D57;"></span>
-                <span class="palette-info">
-                  <span class="palette-name">Antique Gold</span>
-                  <span class="palette-meta">#B08D57 · CMYK 20/30/70/15</span>
-                </span>
-                <span class="palette-copy-status">Copy Hex</span>
-              </button>
-
-              <button class="palette-row" type="button" data-hex="#9E6240">
-                <span class="palette-chip" style="background: #9E6240;"></span>
-                <span class="palette-info">
-                  <span class="palette-name">Desert Earth</span>
-                  <span class="palette-meta">#9E6240 · CMYK 29/49/69/7</span>
-                </span>
-                <span class="palette-copy-status">Copy Hex</span>
-              </button>
-
-              <button class="palette-row" type="button" data-hex="#E6D3A7">
-                <span class="palette-chip" style="background: #E6D3A7;"></span>
-                <span class="palette-info">
-                  <span class="palette-name">Warm Sand</span>
-                  <span class="palette-meta">#E6D3A7 · CMYK 2/9/48/0</span>
-                  <span class="palette-note">Re-sampled from archival PDF; raw export read #F9F496</span>
-                </span>
-                <span class="palette-copy-status">Copy Hex</span>
-              </button>
-            </div>
-            <figcaption class="plate-caption">
-              <span class="plate-fig">FIG. 06 · Calibrated Palette &amp; Click-to-Copy Tokens</span>
-              <span class="plate-source">Colours from the 2011 deck, re-sampled to web tokens</span>
-            </figcaption>
-          </figure>
-        </div>
-
-        <!-- GALLERY E: 1-UP BRAND FLAT-LAY MOCKUP (FIG. 07) -->
-        <div class="gallery-block reveal">
-          <figure class="plate-card" style="margin: 0;" data-lightbox-id="fig-07">
-            <div class="plate-frame" onclick="openLightbox('fig-07')">
-              <button class="plate-expand-btn" type="button" aria-label="Expand Figure 07">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
-              </button>
-              <div class="plate-visual" id="visual-fig-07"><div class="app-trio">
-                  <img src="../images/taj-app-desert.jpg" alt="Desert Muse applications: key card, letterhead, shopping bag, amenity bottles" loading="lazy">
-                  <img src="../images/taj-app-kaleido.jpg" alt="Kaleidoscope applications: key card, letterhead, shopping bag, amenity bottles" loading="lazy">
-                  <img src="../images/taj-app-lantern.jpg" alt="Ray of Life applications: key card, letterhead, shopping bag, amenity bottles" loading="lazy">
-                </div>
-              </div>
-            </div>
-            <figcaption class="plate-caption">
-              <span class="plate-fig">FIG. 07 · Applications Across the Three Routes</span>
-              <span class="plate-source">Application pages from the 2011 concept pitch deck: Desert Muse, Kaleidoscope, Ray of Life</span>
-            </figcaption>
-          </figure>
-        </div>
-
-        <!-- GALLERY F: 2-UP PAIR (FIG. 08 & FIG. 09) -->
-        <div class="gallery-block gallery-grid-2 reveal chapter-section" id="wayfinding" data-chapter="05 · Wayfinding">
-          <!-- Left: FIG. 08 Lobby Site Map Wireframe -->
-          <figure class="plate-card" style="margin: 0;" data-lightbox-id="fig-08">
-            <div class="plate-frame" onclick="openLightbox('fig-08')">
-              <button class="plate-expand-btn" type="button" aria-label="Expand Figure 08">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
-              </button>
-              <div class="plate-visual" id="visual-fig-08">
-                <svg viewBox="0 0 560 400" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstracted Lobby Display Site Map Wireframe">
-                  <rect width="560" height="400" fill="#FBF8F3"/>
-                  <text x="32" y="38" font-family="JetBrains Mono, monospace" font-size="9.5" letter-spacing="1.6" fill="#765A2E">ABSTRACTED SITE MAP · NDA SAFE</text>
-
-                  <!-- Outer estate perimeter -->
-                  <rect x="32" y="54" width="496" height="296" fill="none" stroke="#544741" stroke-width="1" stroke-dasharray="4 3"/>
-
-                  <!-- Formal Gardens -->
-                  <rect x="52" y="74" width="144" height="164" fill="#EAE1D2" stroke="#544741" stroke-width="0.9"/>
-                  <text x="124" y="152" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="14" fill="#1F1815">Formal</text>
-                  <text x="124" y="168" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="14" fill="#1F1815">Gardens</text>
-
-                  <!-- Main Courtyard -->
-                  <rect x="216" y="74" width="164" height="164" fill="rgba(110,26,36,0.08)" stroke="#6E1A24" stroke-width="1.4"/>
-                  <rect x="278" y="136" width="40" height="40" fill="none" stroke="#B08D57" stroke-width="1"/>
-                  <text x="298" y="102" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#6E1A24">MAIN COURTYARD</text>
-
-                  <!-- Palace Riads -->
-                  <rect x="400" y="74" width="108" height="114" fill="#F6F1E7" stroke="#544741" stroke-width="0.9"/>
-                  <text x="454" y="134" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="13.5" fill="#1F1815">Palace Riads</text>
-
-                  <!-- Hammam & Spa -->
-                  <rect x="400" y="204" width="108" height="62" fill="#EAE1D2" stroke="#544741" stroke-width="0.9"/>
-                  <text x="454" y="239" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="10" fill="#1F1815">Hammam &amp; Spa</text>
-
-                  <!-- Porte-Cochere -->
-                  <rect x="216" y="256" width="164" height="58" fill="#F6F1E7" stroke="#544741" stroke-width="1"/>
-                  <text x="298" y="289" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#1F1815">PORTE-COCHÈRE</text>
-
-                  <!-- Atlas Mountain Terrace -->
-                  <rect x="52" y="256" width="144" height="58" fill="#F6F1E7" stroke="#B08D57" stroke-width="1"/>
-                  <text x="124" y="282" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="13" fill="#765A2E">Atlas Mountain</text>
-                  <text x="124" y="298" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="13" fill="#765A2E">Terrace</text>
-
-                  <!-- Compass Rose -->
-                  <g transform="translate(490, 314)">
-                    <circle r="18" fill="none" stroke="#B08D57" stroke-width="1"/>
-                    <polygon points="0,-14 3,0 0,14 -3,0" fill="#6E1A24"/>
-                    <text y="-21" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" fill="#1F1815">N</text>
-                  </g>
-
-                  <!-- Scale Bar -->
-                  <g transform="translate(32, 372)">
-                    <line x1="0" y1="0" x2="96" y2="0" stroke="#1F1815" stroke-width="1.2"/>
-                    <line x1="0" y1="-4" x2="0" y2="4" stroke="#1F1815" stroke-width="1"/>
-                    <line x1="48" y1="-3" x2="48" y2="3" stroke="#1F1815" stroke-width="1"/>
-                    <line x1="96" y1="-4" x2="96" y2="4" stroke="#1F1815" stroke-width="1"/>
-                    <text x="108" y="3" font-family="JetBrains Mono, monospace" font-size="8" fill="#72645B">SCHEMATIC SCALE (REDACTED)</text>
-                  </g>
-                </svg>
-              </div>
-            </div>
-            <figcaption class="plate-caption">
-              <span class="plate-fig">FIG. 08 · Lobby Display Site Map — Abstracted Wireframe</span>
-              <span class="plate-source">Abstracted wireframe (original layouts withheld under NDA)</span>
-            </figcaption>
-          </figure>
-
-          <!-- Right: FIG. 09 Archive & Mentorship Record -->
-          <figure class="plate-card" style="margin: 0;" data-lightbox-id="fig-09">
-            <div class="placard" id="visual-fig-09">
-              <div>
-                <div class="eyebrow" style="margin-bottom: var(--s-4);">Archive &amp; Mentorship Record</div>
-                <div class="placard-table">
-                  <div class="placard-row">
-                    <span class="placard-key">Organization</span>
-                    <span class="placard-val">Tata Elxsi, Industrial Design (ID) Division — Bengaluru &amp; Pune</span>
-                  </div>
-                  <div class="placard-row">
-                    <span class="placard-key">Tenure</span>
-                    <span class="placard-val">June 6 – December 29, 2011 (Diploma submitted 2012)</span>
-                  </div>
-                  <div class="placard-row">
-                    <span class="placard-key">Institution</span>
-                    <span class="placard-val">MAEER&rsquo;s MIT Institute of Design, Pune (Visual Communication Design)</span>
-                  </div>
-                  <div class="placard-row">
-                    <span class="placard-key">Mentorship</span>
-                    <span class="placard-val">R. Venugopal (Tata Elxsi); Ranjana Dani &amp; D. Bhattacharyya (MITID)</span>
-                  </div>
-                  <div class="placard-row">
-                    <span class="placard-key">Deliverables</span>
-                    <span class="placard-val">33-slide concept pitch, 16-page faculty deck, internship report, lobby site-map tryouts</span>
-                  </div>
-                </div>
-              </div>
-              <div class="mono" style="font-size: 0.68rem; color: var(--ink-muted); padding-top: var(--s-4); border-top: 1px solid var(--rule-hairline);">
-                Verified against Tata Elxsi Internship Certificate &amp; Dec 2011 Report.
-              </div>
-            </div>
-            <figcaption class="plate-caption">
-              <span class="plate-fig">FIG. 09 · Archive &amp; Mentorship Placard</span>
-              <span class="plate-source">Tata Elxsi internship record, 2011</span>
-            </figcaption>
-          </figure>
-        </div>
-
       </div>
     </section>
 
@@ -2149,8 +1724,8 @@
             </article>
             <article class="retro-card">
               <div class="retro-num">03</div>
-              <h3 class="retro-title">Physical-to-Digital Wayfinding</h3>
-              <p class="retro-text">Moving from brand storytelling into lobby site maps laid the groundwork for information architecture, spatial hierarchy, and cognitive-load reduction in complex platforms.</p>
+              <h3 class="retro-title">Consistency Across Touchpoints</h3>
+              <p class="retro-text">Carrying one pattern language across cards, stationery, amenities and bags built the habit of designing for consistency across every touchpoint.</p>
             </article>
           </div>
 
@@ -2176,7 +1751,6 @@
       <div class="footer-inner">
         <span>Sucharita Ghosh · Selected Archive (2011–2012)</span>
         <div class="footer-actions">
-          <button class="footer-btn" type="button" id="footerDrawerBtn">Plate Index</button>
           <a href="#top" class="footer-btn">Back to top &uarr;</a>
         </div>
       </div>
@@ -2205,35 +1779,7 @@
         <div class="mono" style="font-size: 0.7rem; color: var(--brand-maroon);">FIG. 01 · Brand Architecture</div>
         <div style="font-size: 0.86rem; color: var(--ink-primary); font-weight: 500;">Redrawn diagram, after the 2011 pitch deck</div>
       </div>
-      <div class="drawer-item">
-        <div class="mono" style="font-size: 0.7rem; color: var(--brand-maroon);">FIG. 02–03 · Semiotics &amp; Audit</div>
-        <div style="font-size: 0.86rem; color: var(--ink-primary); font-weight: 500;">Redrawn diagram, after the 2011 pitch deck</div>
       </div>
-      <div class="drawer-item">
-        <div class="mono" style="font-size: 0.7rem; color: var(--brand-maroon);">FIG. 04 · Three Design Routes</div>
-        <div style="font-size: 0.86rem; color: var(--ink-primary); font-weight: 500;">Derived forms from the 2011 pitch deck</div>
-      </div>
-      <div class="drawer-item">
-        <div class="mono" style="font-size: 0.7rem; color: var(--brand-maroon);">FIG. 05 · Star Construction</div>
-        <div style="font-size: 0.86rem; color: var(--ink-primary); font-weight: 500;">Redrawn construction grid, after the 2011 pitch deck</div>
-      </div>
-      <div class="drawer-item">
-        <div class="mono" style="font-size: 0.7rem; color: var(--brand-maroon);">FIG. 06 · Calibrated Palette</div>
-        <div style="font-size: 0.86rem; color: var(--ink-primary); font-weight: 500;">Redrawn palette with CMYK to web tokens</div>
-      </div>
-      <div class="drawer-item">
-        <div class="mono" style="font-size: 0.7rem; color: var(--brand-maroon);">FIG. 07 · Applications Across Routes</div>
-        <div style="font-size: 0.86rem; color: var(--ink-primary); font-weight: 500;">Real application pages from the 2011 pitch deck</div>
-      </div>
-      <div class="drawer-item">
-        <div class="mono" style="font-size: 0.7rem; color: var(--brand-maroon);">FIG. 08 · Lobby Site Map (NDA)</div>
-        <div style="font-size: 0.86rem; color: var(--ink-primary); font-weight: 500;">Abstracted wireframe, originals withheld under NDA</div>
-      </div>
-      <div class="drawer-item">
-        <div class="mono" style="font-size: 0.7rem; color: var(--brand-maroon);">FIG. 09 · Mentorship &amp; Report</div>
-        <div style="font-size: 0.86rem; color: var(--ink-primary); font-weight: 500;">Mentorship and deliverables record, Tata Elxsi 2011</div>
-      </div>
-    </div>
   </aside>
 
   <!-- =====================================================================
@@ -2414,7 +1960,7 @@
       });
 
       // 7. Lightbox Modal with Prev/Next Navigation & Keyboard Support
-      const plateOrder = ['fig-01', 'fig-02', 'fig-03', 'fig-04', 'fig-05', 'fig-06', 'fig-07', 'fig-08', 'fig-09'];
+      const plateOrder = ['fig-01'];
       let currentPlateIdx = 0;
 
       const lightbox = document.getElementById('lightbox');
