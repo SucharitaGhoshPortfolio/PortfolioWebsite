@@ -1381,6 +1381,12 @@
     .app-tabs{margin-bottom:var(--s-6)}
     .app-stage{background:var(--bg-parchment);border:1px solid rgba(176,141,87,.35)}
     .app-panel[hidden]{display:none}
+    .ctx-board{background:var(--bg-linen);padding:20px;display:grid;gap:28px}
+    .ctx-head h3{font-family:inherit;font-size:1.05rem;margin:0 0 4px}
+    .ctx-head p{font-size:.82rem;color:var(--ink-muted);margin:0 0 10px;max-width:60ch;line-height:1.5}
+    .ctx-row{display:grid;gap:8px}.ctx-row.c2{grid-template-columns:repeat(2,1fr)}.ctx-row.c3{grid-template-columns:repeat(3,1fr)}.ctx-row.c4{grid-template-columns:repeat(4,1fr)}
+    .ctx-row figure{margin:0}.ctx-row img{width:100%;height:210px;object-fit:cover;display:block}
+    @media (max-width:760px){.ctx-row.c3,.ctx-row.c4{grid-template-columns:repeat(2,1fr)}.ctx-row img{height:150px}}
     @media (max-width:760px){.app-trio,.explore-grid{grid-template-columns:1fr}.explore-grid img{height:auto;max-height:260px}}
   </style>
 </head>
@@ -1515,6 +1521,16 @@
               <strong>Archival &amp; Scope Note:</strong> Selected deliverables are abstracted or reconstructed as vector editorial plates in accordance with Tata Elxsi and IHCL confidentiality agreements. My contribution spans the identity pitch system, collateral explorations, and initial live signage/site-map layouts prior to the end of my December 2011 internship. <em>(Historical note: the property opened in July 2013; IHCL exited its management contract in September 2014.)</em>
             </div>
           </div>
+        </div>
+
+        <div class="gallery-block reveal" id="immersion">
+          <figure class="plate-card" style="margin: 0;">
+            <div class="plate-frame"><div class="plate-visual"><div class="ctx-board"><div class="ctx-group"><div class="ctx-head"><h3>Mythic Morocco</h3><p>Deserts, medinas and mellahs at the foot of the Atlas mountains, with Roman, Arab and European influence.</p></div><div class="ctx-row c3"><figure><img src="../images/taj-ctx-koutoubia.jpg" alt="Koutoubia minaret, Marrakech" loading="lazy"></figure><figure><img src="../images/taj-ctx-medina.jpg" alt="Medina alley hung with carpets" loading="lazy"></figure><figure><img src="../images/taj-ctx-kasbah.jpg" alt="Kasbah village in the Atlas valley" loading="lazy"></figure><figure><img src="../images/taj-ctx-tombs.jpg" alt="Saadian tombs" loading="lazy"></figure><figure><img src="../images/taj-ctx-door.jpg" alt="Blue studded door" loading="lazy"></figure><figure><img src="../images/taj-ctx-ramparts.jpg" alt="City ramparts and palms" loading="lazy"></figure></div></div><div class="ctx-group"><div class="ctx-head"><h3>A blend of many cultures</h3><p>Berber, Arab and Mediterranean traditions in food, music, clothing and hospitality.</p></div><div class="ctx-row c2"><figure><img src="../images/taj-ctx-herbs.jpg" alt="Herb seller among copper vessels" loading="lazy"></figure><figure><img src="../images/taj-ctx-dancer.jpg" alt="Dancer in motion" loading="lazy"></figure></div></div><div class="ctx-group"><div class="ctx-head"><h3>Intense burst of colours</h3><p>Marrakech is the red city, but the true spectrum runs through pottery, textiles and zellij: bold blues, rustic oranges, tropical greens and metallic accents.</p></div><div class="ctx-row c3"><figure><img src="../images/taj-ctx-plates.jpg" alt="Painted ceramic plates" loading="lazy"></figure><figure><img src="../images/taj-ctx-slippers.jpg" alt="Babouche slippers" loading="lazy"></figure><figure><img src="../images/taj-ctx-tagines.jpg" alt="Glazed tagine lids" loading="lazy"></figure></div></div><div class="ctx-group"><div class="ctx-head"><h3>Array of intricate patterns</h3><p>A thousand-year-old craft that still drapes the entire city, from carved plaster to tilework.</p></div><div class="ctx-row c4"><figure><img src="../images/taj-ctx-zellij.jpg" alt="Zellij star tilework" loading="lazy"></figure><figure><img src="../images/taj-ctx-carved.jpg" alt="Carved plaster lattice" loading="lazy"></figure><figure><img src="../images/taj-ctx-mosaic.jpg" alt="Radial mosaic" loading="lazy"></figure><figure><img src="../images/taj-ctx-arches.jpg" alt="Pierced plaster arches" loading="lazy"></figure></div></div><div class="ctx-group"><div class="ctx-head"><h3>The Taj Palace and its interiors</h3><p>A desert oasis in the Palmeraie, drawing on Berber kasbahs, Indian pageantry, Ottoman architecture and Thai influence.</p></div><div class="ctx-row c3"><figure><img src="../images/taj-ctx-palace-night.jpg" alt="The palace at night" loading="lazy"></figure><figure><img src="../images/taj-ctx-bedroom.jpg" alt="Guest room" loading="lazy"></figure><figure><img src="../images/taj-ctx-chandelier.jpg" alt="Chandelier" loading="lazy"></figure></div></div></div></div></div>
+            <figcaption class="plate-caption">
+              <span class="plate-fig">IMMERSION · Mood boards that framed the identity routes</span>
+              <span class="plate-source">From the 2012 concept pitch deck (Tata Elxsi). Reference imagery is third-party and shown for context only.</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
